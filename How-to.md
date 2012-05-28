@@ -1,0 +1,1 @@
+Git creates your own local copy of repository. When commiting, only your local repo is changed. You have to select "commit and push", if you want to change this remote repository.
