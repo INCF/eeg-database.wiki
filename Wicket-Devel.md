@@ -8,3 +8,6 @@
 ##EEG old
 * zeptat se copa delaj ty webservice a mozna si nechat trosku povysvetlit soubory.
 * formatovani kodu. vypada to ze tabulator mam jinak dlouhej nez maji kluci. Bylo by asi dobry to srovnat.
+
+##BUGS
+* captcha v old projektu kravne a teda vubec ne malo. v java 1.7 uz nejsou tyhle tridy. Vzhledem k tomu ze mam 1.7 instalnutou a prebouchat celej book na 1.6 neni sranda captcha disabled. Stejne pouziju jinou.
