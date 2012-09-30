@@ -7,3 +7,4 @@
 
 ##EEG old
 * zeptat se copa delaj ty webservice a mozna si nechat trosku povysvetlit soubory.
+* formatovani kodu. vypada to ze tabulator mam jinak dlouhej nez maji kluci. Bylo by asi dobry to srovnat.
