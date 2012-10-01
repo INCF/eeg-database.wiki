@@ -12,6 +12,9 @@
 ##BUGS
 * captcha v old projektu kravne a teda vubec ne malo. v java 1.7 uz nejsou tyhle tridy. Vzhledem k tomu ze mam 1.7 instalnutou a prebouchat celej book na 1.6 neni sranda captcha disabled. Stejne pouziju jinou.
 
+##Wicket
+* potvrzeni registrace po emailu ala wicket story: myslenka tu: (http://www.mail-archive.com/wicket-user@lists.sourceforge.net/msg06211.html)
+
 ## Progress
 * projekt tak trosku zbouchlej dohromady. Commitit to nebudu zatim. Pocitam ze po nakem navrhu postupu asi dojde k razantni zmene projektu ve wicket branch. 
 
