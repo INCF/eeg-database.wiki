@@ -14,3 +14,18 @@
 
 ## Progress
 * projekt tak trosku zbouchlej dohromady. Commitit to nebudu zatim. Pocitam ze po nakem navrhu postupu asi dojde k razantni zmene projektu ve wicket branch. 
+
+
+## Project structure
+
+* cz.zcu.kiv.eegdatabase - project package.
+ * wui - Wicket base package.
+  * app - EEGDatabaseApplication - hlavni trida projektu + soubory s preklady.
+   * test - TestPage - quick example. nic vic.
+  * components - base package pro univerzalni componenty pro Wicket.
+   * feedback - vse okolo feedback zprav a panelu.
+   * menu - definice pro enum reprezentujici menu a base menu pro aplikaci(prozatim zde).
+    * ddm - componenty pro vznik drop down menu na stranku.
+   * page - predci pro stranky. BasePage pro jakoukoliv stranku. MenuPage pro stranku ktera obsahuje menu.
+   * utils - pomocne tridy pro praci s resource, pageparametres atd...
+  * ui - base package pro specificke stranky aplikace.
