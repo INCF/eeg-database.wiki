@@ -7,7 +7,7 @@
 ##Examples
 * Wicket Example Library (http://www.wicket-library.com/wicket-examples/index.html) **!!! recommend to see !!!**
 
-**##Dev**elopment
+##Development
 ### Web
 * Wicket wiki with usefull tutorials and advice (https://cwiki.apache.org/WICKET/).
 * Wicket in Action webpage: some usefull advice (http://wicketinaction.com/).
