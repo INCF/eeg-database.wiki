@@ -14,6 +14,8 @@
 
 ##Wicket
 * potvrzeni registrace po emailu ala wicket story: myslenka tu: (http://www.mail-archive.com/wicket-user@lists.sourceforge.net/msg06211.html)
+* CSS
+ * dodat feedback css pro zpravy.
 
 ## Progress
 * projekt tak trosku zbouchlej dohromady. Commitit to nebudu zatim. Pocitam ze po nakem navrhu postupu asi dojde k razantni zmene projektu ve wicket branch. 
