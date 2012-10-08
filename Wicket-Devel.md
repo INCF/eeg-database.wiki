@@ -35,3 +35,7 @@
    * page - predci pro stranky. BasePage pro jakoukoliv stranku. MenuPage pro stranku ktera obsahuje menu.
    * utils - pomocne tridy pro praci s resource, pageparametres atd...
   * ui - base package pro specificke stranky aplikace.
+
+## Screens
+
+![Monday 08/10/2012](http://imageshack.us/a/img201/852/pondeli.jpg)
