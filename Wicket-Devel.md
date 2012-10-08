@@ -19,7 +19,9 @@
 
 ## Progress
 * projekt tak trosku zbouchlej dohromady. Commitit to nebudu zatim. Pocitam ze po nakem navrhu postupu asi dojde k razantni zmene projektu ve wicket branch. 
-* vytvorena zakladni predek pro stranku ktera obsahuje hlavicku paticku a jen se meni telo. Upraven layout podle puvodni verze.
+* vytvorena zakladni predek pro stranku ktera obsahuje hlavicku paticku a jen se meni telo. Upraven layout podle puvodni verze. Pridany klicky do properties.
+
+* vytvorena sada stranek kterou obsahuje i puvodni portal. Zatim jsou prazdne. Pozdeji budou dodelany ale zatim budou pouzity pro testy Spring Security.
 
 
 ## Project structure
