@@ -6,8 +6,11 @@
 
 
 ##EEG old
-* zeptat se copa delaj ty webservice a mozna si nechat trosku povysvetlit strukturu.
-* formatovani kodu. vypada to ze tabulator mam jinak dlouhej nez maji kluci. Bylo by asi dobry to srovnat.
+* SimpleAuthorizationManager - dela vse a uplne zbytecne musi pak byt vsude.
+* HibernateDatebaseService - nevim kdo to pojmenovaval ale radsi mlcim. Tyka se vyzkumnych skupin. Pocitam ze by se to teda melo hodit k beane co se timto zabyva. 
+* Celkove structuru predelat. Z tohodle by se jeden zcvoknul. Beany obcas nemaj specializaci a pak jsou nacpany vsude.
+
+* Configurace Springu je orisek. Vznikne novy xml DAO jen pro dao. ApplicationContext bude sefovat vrtvy dal pro wicket atd. webservice.xml bude pro webove sluzby jako doted. Controllers.xml zahodit. A udelat tom nakou kulturu.
 
 ##BUGS
 * captcha v old projektu kravne a teda vubec ne malo. v java 1.7 uz nejsou tyhle tridy. Vzhledem k tomu ze mam 1.7 instalnutou a prebouchat celej book na 1.6 neni sranda captcha disabled. Stejne pouziju jinou.
@@ -21,7 +24,8 @@
  * pro dialogy mozna vytvorit predka pro jednodussi praci. ma to dost nastaveni a obyc dialog s OK buttonem by se hodil.
 
 ## Progress
-* registracni stranka hotova.
+* base security - prihlaseni odhlaseni hotovo.
+* registrace + potvrzeni hotovo.
 
 
 ## Project structure
