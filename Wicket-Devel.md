@@ -22,8 +22,8 @@
 ## Progress
 * base security - prihlaseni odhlaseni hotovo.
 * security vylepse - in progress (komponenta pro leve menu by mohla hlidat prava pristupu jako horni menu)
-* registrace + potvrzeni hotovo.
-* zobrazeni uctu + zmena hesla hotovo.
+* registrace + potvrzeni hotovo + testovano.
+* zobrazeni uctu + zmena hesla hotovo + testovano
 * zapomenuti hesla - in progress
 * administrace - in progress
 * vyzkumne skupiny - detail page z casti hotova - in progress
