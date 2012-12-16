@@ -24,7 +24,7 @@
 * security vylepse - in progress (komponenta pro leve menu by mohla hlidat prava pristupu jako horni menu)
 * registrace + potvrzeni hotovo + testovano.
 * zobrazeni uctu + zmena hesla hotovo + testovano
-* zapomenuti hesla - in progress
+* zapomenuti hesla - hotovo + testovano.
 * administrace - in progress
 * vyzkumne skupiny - detail page z casti hotova - in progress
 
