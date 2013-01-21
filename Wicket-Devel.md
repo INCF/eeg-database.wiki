@@ -25,6 +25,8 @@
 * registrace + potvrzeni hotovo + testovano.
 * zobrazeni uctu + zmena hesla hotovo + testovano
 * zapomenuti hesla - hotovo + testovano.
+* Facebook a LinkedIn login + registrace hotovo. Bude dobry to testnout poradne.
+* remember me chovani - in progress
 * administrace - in progress
 * vyzkumne skupiny - detail page z casti hotova - in progress
 
