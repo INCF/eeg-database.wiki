@@ -11,6 +11,8 @@
 ### Web
 * Wicket wiki with usefull tutorials and advice (https://cwiki.apache.org/WICKET/).
 * Wicket in Action webpage: some usefull advice (http://wicketinaction.com/).
+* Zpusob jak obarovavat validovane componenty pokud nejsou validni:
+( http://m3g4h4rd.blogspot.cz/2010/10/customized-feedback-container-for.html , http://stuq.nl/weblog/2008-09-03/user-friendly-form-validation-with-wicket )
 
 ### Book
 * Wicket in Action - start and introduce Wicket Framework (structure, pages, example is e-shop).
