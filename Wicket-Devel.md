@@ -3,6 +3,9 @@
 ##GIT
  * ze by mi prisel zrovna peknej se rict neda. po 2 hodinach snahy rozchodit nakej plugin je prikazova radka muj nejvetsi kamarad.
 
+##Co by se melo predelat
+ * datova vrstva - predelat tak aby pri volani DAO se i urcovalo razeni prvku v listu a tim padem radila database. Takhle je to napytel pomaly.
+ * Implementace datumu predelat z Timestamp do cehokoliv jinyho. Doporucuju JodaDateTime knihovnu. Nebo obyc Date. Hibernate s tim pracovat umi a na timestampu si akorat namlatime.
 
 
 ##EEG old
@@ -14,7 +17,7 @@
 
 ##Wicket
 * CSS
- * dodat feedback css pro zpravy.
+ * dodat feedback css pro zpravy. - hotovo
 
 * WIQUERY
  * pro dialogy mozna vytvorit predka pro jednodussi praci. ma to dost nastaveni a obyc dialog s OK buttonem by se hodil.
