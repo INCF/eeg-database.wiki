@@ -6,6 +6,7 @@
 ##Co by se melo predelat
  * datova vrstva - predelat tak aby pri volani DAO se i urcovalo razeni prvku v listu a tim padem radila database. Takhle je to napytel pomaly.
  * Implementace datumu predelat z Timestamp do cehokoliv jinyho. Doporucuju JodaDateTime knihovnu. Nebo obyc Date. Hibernate s tim pracovat umi a na timestampu si akorat namlatime.
+ * Pouzit Criteria pri pri praci s listama na urovni hibernatu. Umozni to pomoci jednoducheho postupu filtrovat data na urovni databaze. Seznamy budou moci mit filtry. To by mohlo vyresit problem s vyhledavanim jenom urciteho objektu.
 
 
 ##EEG old
