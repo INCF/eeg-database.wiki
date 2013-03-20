@@ -1,9 +1,9 @@
 #Wicket development page
  * zde mate nejaky uzitecny informace pro vyvoj nad novym portalem v technologii Wicket. Je to psany bez diakritiky a ne moc zrovna spravne cesky ale je to spis takovej muj mensi blog o tom co a jak se delo a deje. Presnej progres a popis zmen bude po te uveden v bakalarske praci. 
- * pokud bude nekdo novy zacinat vyvoj na frameworku wicket je dobry se opravdu seznamit s technologii od zacatku pomoci nejakych tutorialu nebo knih. Framework neni slozitej. Ale snazit se ho pochopit z kodu je hloupost. Usnadnite si praci a usetrite cas kdyz rovnou se podivate na nejaky dobry zdroj.
+ * pokud bude nekdo novy zacinat vyvoj na frameworku wicket je dobry se opravdu seznamit s technologii od zacatku pomoci nejakych tutorialu nebo knih. Framework neni slozitej. Ale snazit se ho pochopit z kodu je hloupost. Usnadnite si praci a usetrite cas kdyz se rovnou podivate na nejaky dobry zdroj.
 
 ##Co by se melo predelat v budoucnu:
- * datova vrstva - predelat tak aby pri volani DAO se i urcovalo razeni prvku v listu a tim padem prvky v listu radila database. Razeni co je implementovano doted pomoci comparatoru za pomoci reflexe je pomaly reseni.
+ * datova vrstva - predelat tak aby pri volani DAO se urcovalo razeni prvku v listu a tim padem prvky v listu radila database. Razeni co je implementovano doted pomoci comparatoru za pomoci reflexe je pomaly reseni.
  * Implementace datumu predelat z Timestamp do cehokoliv jinyho. Doporucuju JodaDateTime knihovnu. Nebo obyc Date. Hibernate s tim pracovat umi a Timestamp hodne pridelava praci pro vyvoj.
  * Pouzit Criteria pri pri praci s listama na urovni hibernatu. Umozni to pomoci jednoducheho postupu filtrovat data na urovni databaze. Seznamy budou moci mit filtry. To by mohlo vyresit problem s vyhledavanim jenom urciteho objektu.
  * Vsechny vycty hodnot prepsat do ENUMu. Nektery uz ted jsou prepsany. (UserRole, GroupRole, Laterality, Gender)
@@ -16,7 +16,7 @@
 
 
 ##BUGS
-* klidne sem piste bugy co jste nasli s popisem. Nebo vytvorit ISSUE. Nebo oboji.
+* klidne sem piste bugy co jste nasli s popisem. Nebo vytvorit ISSUE nebo oboji.
 
 ##Wicket
 _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
@@ -25,6 +25,10 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
 * pro praci s properties klickama pro ziskani retezce ze souboru properties je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/ResourceUtils.java). Trida obsahuje staticke metody ktere vraci bud primo string nebo model pro wicket obsahujici string ktery je pod properties klickem v pameti.
 * pro praci s parametrama stranek pro odkazy a prechody mezi strankama je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/PageParametersUtils.java). Trida je schopna generovat objekt PageParameters ktere slouzi pro predavani parametru strankam.
 * Predkove pro stranky jsou 2. BasePage definuje jen nektere zabezpeceni a defaultni pararameter DEFAULT_PARAM_ID. Tento parameter slouzi pro jednodussi pouziti parametru stranek protoze PageParameterUtils umi generovat pomoci metody "getDefaultPageParameters(...)" rovnou parametry pro stranku kde parameter je pouzit prave tento DEFAULT_PARAM_ID. Pouzivam ho pro prechod treba z listu na detail kdy jako tento parameter dam ID objektu co chci zobrazit. Na detailu stranky si jen vytahnu z parametru pres tento stejny klic ID objektu co chci zobrazit na detailu a zobrazim tento objekt pomoci stranky. Krasnej priklad je treba Seznam uzivatelu a jejich detail.
+
+## Datova vrstva
+ * pro pristup k datum z hibernatu jsou napsany objekty DAO. Pri pridani tabulky do projekty vznika entity a je dobry k ni rovnou napsat DAO. 
+ * Pro pristup k datum z wicketu se pouziva konstrukce FACADE > SERVICE > DAO. Duvod je jednoduchy. Rozvrstveni usnadnuje vyvoj a zmeny. Facada slouzi pro volani SERVICE a prozatim neslouzila k nicemu vic ale jedna dalsi vrstva se hodi. Service resi transakce. Metody v ni ktere volaji DAO a pracuji s daty v databazi by meli mit anotaci TRANSACTIONAL. Zaroven se v SERVICE provadi dodatecna logika nad datovou vrstvou. Treba pri registraci se resi poslani emailu. Pri vytvoreni nove skupiny se zde provadi jeste vytvoreni defaultnich ciselniku. DAO by potom melo manipulovat primo s hibernatem pomoci HQL nebo criterii.
 
 ## Progress
 * base security - prihlaseni odhlaseni hotovo + testovano.
