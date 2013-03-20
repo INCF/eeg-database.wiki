@@ -1,4 +1,6 @@
-#Wicket development page - a tady si budu povidat ja sam se sebou.
+#Wicket development page
+ * zde mate nejaky uzitecny informace pro vyvoj nad novym portalem v technologii Wicket. Je to psany bez diakritiky a ne moc zrovna spravne cesky ale je to spis takovej muj mensi blog o tom co a jak se delo a deje. Presnej progres a popis zmen bude po te uveden v bakalarske praci. 
+ * pokud bude nekdo novy zacinat vyvoj na frameworku wicket je dobry se opravdu seznamit s technologii od zacatku pomoci nejakych tutorialu nebo knih. Framework neni slozitej. Ale snazit se ho pochopit z kodu je hloupost. Usnadnite si praci a usetrite cas kdyz rovnou se podivate na nejaky dobry zdroj.
 
 ##Co by se melo predelat v budoucnu:
  * datova vrstva - predelat tak aby pri volani DAO se i urcovalo razeni prvku v listu a tim padem prvky v listu radila database. Razeni co je implementovano doted pomoci comparatoru za pomoci reflexe je pomaly reseni.
