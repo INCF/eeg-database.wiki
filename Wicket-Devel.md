@@ -4,6 +4,8 @@
  * datova vrstva - predelat tak aby pri volani DAO se i urcovalo razeni prvku v listu a tim padem prvky v listu radila database. Razeni co je implementovano doted pomoci comparatoru za pomoci reflexe je pomaly reseni.
  * Implementace datumu predelat z Timestamp do cehokoliv jinyho. Doporucuju JodaDateTime knihovnu. Nebo obyc Date. Hibernate s tim pracovat umi a Timestamp hodne pridelava praci pro vyvoj.
  * Pouzit Criteria pri pri praci s listama na urovni hibernatu. Umozni to pomoci jednoducheho postupu filtrovat data na urovni databaze. Seznamy budou moci mit filtry. To by mohlo vyresit problem s vyhledavanim jenom urciteho objektu.
+ * Vsechny vycty hodnot prepsat do ENUMu. Nektery uz ted jsou prepsany. (UserRole, GroupRole, Laterality, Gender)
+ * Vsechny konstanty pouzite nekde v projektu do CoreConstants nebo do pomocnych trid.
 
 
 ##EEG Old Portal - git branch
@@ -12,8 +14,15 @@
 
 
 ##BUGS
+* klidne sem piste bugy co jste nasli s popisem. Nebo vytvorit ISSUE. Nebo oboji.
 
 ##Wicket
+_* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
+* projekt po stazeni jde spustit pres maven. Prikaz "mvn jetty:run-war". Projekt pobezi na adrese localhostu na portu 8080. http://localhost:8080/
+* v package wui/app najdete tridu ktera mountuje stranky do wicketu na danou URL. takze pokud vite URL tak stranku kterou hledate najdete v teto tride kde u url najdete primo class. Mountovani slouzi k tomu aby nebylo URL moc dlouhy. Defaultne je URL vytvoreno pomoci kompletniho vypisu package.
+* pro praci s properties klickama pro ziskani retezce ze souboru properties je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/ResourceUtils.java). Trida obsahuje staticke metody ktere vraci bud primo string nebo model pro wicket obsahujici string ktery je pod properties klickem v pameti.
+* pro praci s parametrama stranek pro odkazy a prechody mezi strankama je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/PageParametersUtils.java). Trida je schopna generovat objekt PageParameters ktere slouzi pro predavani parametru strankam.
+* Predkove pro stranky jsou 2. BasePage definuje jen nektere zabezpeceni a defaultni pararameter DEFAULT_PARAM_ID. Tento parameter slouzi pro jednodussi pouziti parametru stranek protoze PageParameterUtils umi generovat pomoci metody "getDefaultPageParameters(...)" rovnou parametry pro stranku kde parameter je pouzit prave tento DEFAULT_PARAM_ID. Pouzivam ho pro prechod treba z listu na detail kdy jako tento parameter dam ID objektu co chci zobrazit. Na detailu stranky si jen vytahnu z parametru pres tento stejny klic ID objektu co chci zobrazit na detailu a zobrazim tento objekt pomoci stranky. Krasnej priklad je treba Seznam uzivatelu a jejich detail.
 
 ## Progress
 * base security - prihlaseni odhlaseni hotovo + testovano.
@@ -40,14 +49,13 @@
  * logic - package pro stare controlery v projektu. Aktualne pouzivane controllery jsou jen v package "social" kvuli prihlaseni na socialni site. **Ostatni controllery jsou postupne prepisovany do technologie Wicket.**
  * webservices - package pro webove sluzbu a komunikaci s mobilnim clientem pro portal.
  * wui - Wicket base package.
-  * app - EEGDatabaseApplication - hlavni trida projektu + soubory s preklady.
-   * test - TestPage - quick example. nic vic.
-  * components - base package pro univerzalni componenty pro Wicket.
-   * feedback - vse okolo feedback zprav a panelu.
-   * menu - definice pro enum reprezentujici menu a base menu pro aplikaci(prozatim zde).
-    * ddm - componenty pro vznik drop down menu na stranku.
-   * page - predci pro stranky. BasePage pro jakoukoliv stranku. MenuPage pro stranku ktera obsahuje menu.
-   * utils - pomocne tridy pro praci s resource, pageparametres atd...
+  * wui.app - EEGDatabaseApplication - hlavni trida projektu + soubory s preklady.
+  * wui.components - base package pro univerzalni componenty pro Wicket.
+   * wui.components.feedback - vse okolo feedback zprav a panelu.
+   * wui.components.menu - definice pro enum reprezentujici menu a base menu pro aplikaci(prozatim zde).
+   * wui.components.ddm - componenty pro vznik drop down menu na stranku.
+   * wui.components.page - predci pro stranky. BasePage pro jakoukoliv stranku. MenuPage pro stranku ktera obsahuje menu.
+   * wui.components.utils - pomocne tridy pro praci s resource, pageparametres atd...
   * ui - base package pro specificke stranky aplikace. Zde se nachazeji jednotlive Wicket stranky.
   * core - jednotlive Facade a Service objekty zajistujici pristup k datum a logiku na urovni dat. Manipulace s transakce probiha v Service objektech. Tyhle 3 vrstvy pro pristup k datum je nutne dodrzovat kvuli jednotnosti architektury v projektu.
 
@@ -67,4 +75,9 @@
 * /eeg-database/src/main/webapp/WEB-INF/ - ostatni soubory co zde nejsou uvedeny jsou pozustatek stare verze portalu a budou odstraneny pozdeji.
 
 
-## Screens
+## Muj proces prepisu:
+* zde zkusim nastinit jak asi prepis puvodniho portalu do technologie wicket probiha. 
+ * Najdu si jsp sablonu a k ni prislusny controler, validator a command. Command je temer k nicemu. Da se pouzivat primo entita hibernatu pro praci. Controller v sobe obsahuje vetsinou logiku zobrazeni a logiku prace se strankou. JSP sablona obsahuje structuru stranky. Wicket stranka je tvorena 2ma soubory. html soubor definuje structuru a pozici komponent. .java obsahuje data componenty akce eventy atd. 
+ * Prepis probiha takto. Z jsp sablony ziskam structuru a vzhled stranky. Vycistim z ni specificke veci pro JSP a zbyde mi opravdu cisty HTML text. Upravim tridy. Vymazu veci ktere dogeneruje wicket. Jako <option> pro html componenty <select>. Tu nam tam doda wicket componenta az ji dame polozky co v seznamu pak chceme videt. 
+ * Z html potom je videt jak mam poskladat structuru component. Jestli potrebuju formular atd. V javove tride pro stranku pak pripravim jednotlive componenty s jejich specifickymy ID. Pokud je to formular dodam validace. Ruzne tlacitka a odkazy jsou take componenty a jejich akce se zpracovavaji v metodach onClick, onSubmit. staci pridat componentu a ona si sama vynuti dopsani teto metody. Z controleru vezmu logiku chovani stranek pri submitu nebo pri ruznych akcich a prepisu ji do stranky. IDcka ktera jsme priradili componentam dodam do html souboru. Stranku pridam do menu nebo do odkazu ktere na ni maji vest. V zakladni aplikaci wicketu ji priradim jeji url pod kterym bude v prohlizeci videt. Pridam anotaci pro autorizaci a zabezpeceni. Je dobre si stranku parkrat zkusit otestovat zda jeji chovani opravdu sedi.
+* Tento postup fungovat muze ale i nemusi. Nektere stranky muzou mit structuru ktera se primo pro wicket nehodi. Neni dobre se tohodle primo drzet. Staci se zamyslet jak to pro wicket upravit aby to bylo pro nej jednodussi. Drzet za kazdou cenu stejnej vzhled webu neni dobry pro pripady kdy JSP sablona to zvlada jednodusse ale pro wicket je tento layout velmi pracny. Rozvrzeni component do mensich panelu a fragmentu muze ale nemusi byt prinosem.
