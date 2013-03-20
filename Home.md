@@ -5,6 +5,7 @@ If you are at first time here, please click on "Watch" button above. This projec
 
 # For Developers
 
-* [[Wicket-workspace]]
-* [[Wicket-devel][Zakladni informace pro vyvojare - PRECIST !]]
+* Zakladni infromace o technologii Wicket : [[Wicket-workspace]]
+
+* Zakladni informace pro vyvojare : [[Wicket-devel]]
 
