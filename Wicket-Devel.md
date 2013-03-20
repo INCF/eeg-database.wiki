@@ -61,7 +61,7 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
   * ui - base package pro specificke stranky aplikace. Zde se nachazeji jednotlive Wicket stranky.
   * core - jednotlive Facade a Service objekty zajistujici pristup k datum a logiku na urovni dat. Manipulace s transakce probiha v Service objektech. Tyhle 3 vrstvy pro pristup k datum je nutne dodrzovat kvuli jednotnosti architektury v projektu.
 
-### Dodatecne informace pro vyvoj.
+## Dodatecne informace pro vyvoj.
 * properties soubory pro textove retezce pouzite v projektu a pro ruzne chybove hlasky nebo nadpisy atd jsou ted v "/eeg-database/src/main/resources/cz/zcu/kiv/eegdatabase/wui/app/EEGDataBaseApplication.properties". Vsechny ostatni properties soubory co nejsou konfiguracniho charakteru jsou pozustatky ze stareho portalu a budou pozdeji odstraneny.
 
 * /eeg-database/src/main/webapp/WEB-INF/applicationContext.xml - nahazuje Spring, Wicket, Security, beany pouzite v projektu. Zde se uvadeji vsechny nove beany co maji bezet ve Spring contextu pokud to neni DAO objekt.
@@ -77,7 +77,7 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
 * /eeg-database/src/main/webapp/WEB-INF/ - ostatni soubory co zde nejsou uvedeny jsou pozustatek stare verze portalu a budou odstraneny pozdeji.
 
 
-## Muj proces prepisu:
+### Muj proces prepisu:
 * zde zkusim nastinit jak asi prepis puvodniho portalu do technologie wicket probiha. 
  * Najdu si jsp sablonu a k ni prislusny controler, validator a command. Command je temer k nicemu. Da se pouzivat primo entita hibernatu pro praci. Controller v sobe obsahuje vetsinou logiku zobrazeni a logiku prace se strankou. JSP sablona obsahuje structuru stranky. Wicket stranka je tvorena 2ma soubory. html soubor definuje structuru a pozici komponent. .java obsahuje data componenty akce eventy atd. 
  * Prepis probiha takto. Z jsp sablony ziskam structuru a vzhled stranky. Vycistim z ni specificke veci pro JSP a zbyde mi opravdu cisty HTML text. Upravim tridy. Vymazu veci ktere dogeneruje wicket. Jako <option> pro html componenty <select>. Tu nam tam doda wicket componenta az ji dame polozky co v seznamu pak chceme videt. 
