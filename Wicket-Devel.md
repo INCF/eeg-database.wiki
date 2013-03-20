@@ -21,7 +21,7 @@
 ##Wicket
 _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
 * projekt po stazeni jde spustit pres maven. Prikaz "mvn jetty:run-war". Projekt pobezi na adrese localhostu na portu 8080. http://localhost:8080/
-* Pro stranky je pripravenej predek MenuPage kterej obsahuje horni menu, pres setPageTitle tomu vyplnite title v hlavicce html. Obsahuje zakladni Feedback panel pro zpravy. Pres metodu getFeedback se na nej dostanete. A zbytek si do stranky musite uz pridat.
+* Pro stranky je pripravenej predek MenuPage kterej obsahuje hlavicku, paticku a horni menu, pres setPageTitle tomu vyplnite title v hlavicce html. Obsahuje zakladni Feedback panel pro zpravy. Pres metodu getFeedback se na nej dostanete. A zbytek si do stranky musite uz pridat. Priklad WelcomePage, atd.
 * v package wui/app najdete tridu ktera mountuje stranky do wicketu na danou URL. takze pokud vite URL tak stranku kterou hledate najdete v teto tride kde u url najdete primo class. Mountovani slouzi k tomu aby nebylo URL moc dlouhy. Defaultne je URL vytvoreno pomoci kompletniho vypisu package.
 * pro praci s properties klickama pro ziskani retezce ze souboru properties je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/ResourceUtils.java). Trida obsahuje staticke metody ktere vraci bud primo string nebo model pro wicket obsahujici string ktery je pod properties klickem v pameti.
 * pro praci s parametrama stranek pro odkazy a prechody mezi strankama je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/PageParametersUtils.java). Trida je schopna generovat objekt PageParameters ktere slouzi pro predavani parametru strankam.
