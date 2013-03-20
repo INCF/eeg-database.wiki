@@ -26,9 +26,11 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
 * pro praci s parametrama stranek pro odkazy a prechody mezi strankama je napsana pomocna trida(/eeg-database/src/main/java/cz/zcu/kiv/eegdatabase/wui/components/utils/PageParametersUtils.java). Trida je schopna generovat objekt PageParameters ktere slouzi pro predavani parametru strankam.
 * Predkove pro stranky jsou 2. BasePage definuje jen nektere zabezpeceni a defaultni pararameter DEFAULT_PARAM_ID. Tento parameter slouzi pro jednodussi pouziti parametru stranek protoze PageParameterUtils umi generovat pomoci metody "getDefaultPageParameters(...)" rovnou parametry pro stranku kde parameter je pouzit prave tento DEFAULT_PARAM_ID. Pouzivam ho pro prechod treba z listu na detail kdy jako tento parameter dam ID objektu co chci zobrazit. Na detailu stranky si jen vytahnu z parametru pres tento stejny klic ID objektu co chci zobrazit na detailu a zobrazim tento objekt pomoci stranky. Krasnej priklad je treba Seznam uzivatelu a jejich detail.
 
-## Datova vrstva
+## Datova vrstva a architektura vrstev.
  * pro pristup k datum z hibernatu jsou napsany objekty DAO. Pri pridani tabulky do projekty vznika entity a je dobry k ni rovnou napsat DAO. 
  * Pro pristup k datum z wicketu se pouziva konstrukce FACADE > SERVICE > DAO. Duvod je jednoduchy. Rozvrstveni usnadnuje vyvoj a zmeny. Facada slouzi pro volani SERVICE a prozatim neslouzila k nicemu vic ale jedna dalsi vrstva se hodi. Service resi transakce. Metody v ni ktere volaji DAO a pracuji s daty v databazi by meli mit anotaci TRANSACTIONAL. Zaroven se v SERVICE provadi dodatecna logika nad datovou vrstvou. Treba pri registraci se resi poslani emailu. Pri vytvoreni nove skupiny se zde provadi jeste vytvoreni defaultnich ciselniku. DAO by potom melo manipulovat primo s hibernatem pomoci HQL nebo criterii.
+* pekny priklad PersonFacade > PersonService > PersonDAO - rozhrani. Jejich implementace ukazuji jak rozvrstveni vypada. PersonFacadeImpl > PersonServiceImpl > implementace DAO. 
+* Proc jsou rozhrani a jejich implementace. Ve spring contextu se definuji beany. Diky tomu ze PersonFacadeImpl implementuje PersonFacade. Tak tam kde potrebuju tento objekt dam jen jeho rozhrani. Spring doplni beanu podle typu a tim padem nam doda PersonFacadeImpl.Doplni pokud si o ni rekneme. Pouzivam anotaci Required nad setter ve tride kde ten obejtk chci. Funguje i autowired. 
 
 ## Progress
 * base security - prihlaseni odhlaseni hotovo + testovano.
