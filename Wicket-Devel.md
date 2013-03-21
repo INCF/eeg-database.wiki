@@ -17,7 +17,7 @@
 
 ##BUGS
 * klidne sem piste bugy co jste nasli s popisem. Nebo vytvorit ISSUE nebo oboji.
-* ** NASEL JSEM BUG VE WICKETU. Problem je v aktualne nejnovejsi verzi. Pri pouziti FileUploadFieldu a submit akce vyvolane Ajaxovym tlacitkem nebo linkem. Aktualne tahle kombinace neni funkcni v opere od verze 12+. Nahlaseno na wicket bug tracker.**
+* **NASEL JSEM BUG VE WICKETU. Problem je v aktualne nejnovejsi verzi. Pri pouziti FileUploadFieldu a submit akce vyvolane Ajaxovym tlacitkem nebo linkem. Aktualne tahle kombinace neni funkcni v opere od verze 12+. Nahlaseno na wicket bug tracker.**
 
 ##Wicket
 _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
