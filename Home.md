@@ -8,5 +8,4 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Zakladni infromace o technologii Wicket : [[Wicket-workspace]]
 
 * Zakladni informace pro vyvojare : [[Wicket-devel]]
-* Zakladni pravidla pro vyvojare:  
-
+* Zakladni pravidla pro vyvojare (CZECH ONLY):  [[Basic rules]]
