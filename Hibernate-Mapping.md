@@ -1,5 +1,3 @@
-# Hibernate Mapping
-
 ## branch: master (only xml mapping)
 Currently, _hibernate.cfg.xml_ is ignored.
 
