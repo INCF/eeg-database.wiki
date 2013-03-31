@@ -16,6 +16,7 @@
 
 ### Book
 * Wicket in Action - start and introduce Wicket Framework (structure, pages, example is e-shop).
-* Wicket Cookbook - features, utilities, better ways how to use Wicket.
-* Wicket GUIDE - Příručka pro Wicket framework. https://code.google.com/p/wicket-guide/
+* Wicket GUIDE - Free guide for Wicket framework. https://code.google.com/p/wicket-guide/
+* Wicket Cookbook - features, utilities, better ways how to use Wicket. Nothing for newbie.
+
 
