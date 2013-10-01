@@ -1,6 +1,6 @@
 File Header for intelliJ Idea. You can simply replace your default header file by this one. Its usage is compulsory in all source files
 
-``
+> ``
 /***********************************************************************************************************************
  *
  * This file is part of the ${PROJECT_NAME} project
@@ -26,4 +26,4 @@ File Header for intelliJ Idea. You can simply replace your default header file b
  *
  **********************************************************************************************************************/
 
-``
+> ``
