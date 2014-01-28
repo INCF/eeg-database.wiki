@@ -12,7 +12,8 @@
 * Migrated properties: 
  * Hardware, Software, Disease, Pharmaceutical, Weather, Temperaure, Digitization, ProjectType. 
  * They are represented as GenericParameter with structure:
-<source lang="jscript">
+
+<source lang="csharp">
 { 
   "name": "hardware/software/etc...", 
   "valueString": "textual value if applicable for this parameter", 
@@ -24,6 +25,7 @@
       "value": "some value"
 
   ] }
+
 </source>
 
 **Where does it join together?**
