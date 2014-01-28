@@ -1,6 +1,6 @@
 ## General info - master branch
 **Following info is valid since Jan 2014:**
-* Database was migrated from oracle to postgres. Because of this, some POJO properties was removed (like ora_rowscan, oracle.Blob data types etc.). XML data types used in scenario schemas has been removed too - as they are not supported in postgres and its not intended to use them at all.
+* Database was migrated from oracle to postgres. Because of this, some POJO properties were removed (like ora_rowscan, oracle.Blob data types etc.). XML data types used in scenario schemas has been removed too - as they are not supported in postgres and its not intended to use them at all.
 * The database has been completely recreated by Hibernate (hbm2ddl.auto=create), some unnecessary SQL alter scripts were removed (and their meaning has been reflected in the new mapping - see below.
 * Whole portal now uses only @annotation mapping. All hbm.xml mapping files were deleted. Mapping now reflects actual DB structure.
 * All connection strings are now specified ONLY in project.properties. Thanks to this, hibernate.cfg.xml has been removed and hibernate configuration is simplified inside Spring's applicationContext.xml
