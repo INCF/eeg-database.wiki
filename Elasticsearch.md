@@ -120,3 +120,73 @@ I've heard there are some teams working on some kind of offline sync/backup/what
 
 * I have personally tested the Elasticsearch-Exporter (a nodejs module that dumps whole index into one file that can be re-imported on another machine) - useful during changes in mapping and reindexing whole data. 
 
+
+## Queries and DAO interface
+
+
+Sample experimet (so we know what are we talking about):
+
+```json
+{
+  "experimentId": "123",
+  "params": [
+    {
+      "name": "temperature",
+      "valueString": null,
+      "valueInteger": 30,
+      "attributes": []
+    },
+    
+    {
+      "name": "hardware",
+      "valueString": "Intel Xeon III",
+      "valueInteger": null,
+      "attributes": [
+        { "name": "year", "value": "2013"   },
+        { "name": "frequency", "value": "2,3GHz"   },
+        { "name": "model", "value": "xx1yy2.9"   },
+        { "name": "cacheSize", "value": "2MB"   },
+        { "name": "hyperthreading", "value": "yes"   }
+      ]
+    },
+    
+    {
+      "name": "tested subject",
+      "valueString": "Mouse 128.2",
+      "valueInteger": null,
+      "attributes": [
+        { "name": "color", "value": "red"   },
+        { "name": "length", "value": "150mm"   },
+        { "name": "weight", "value": "350g"   }
+      ]
+    }  
+  ]
+}
+```
+
+Methods:
+```java
+//searches in params.name AND params.valueString 
+List<Experiment> searchByParameter (String paramName, String paramValue)
+
+
+//searches in params.name AND params.valueInteger
+List<Experiment> searchByParameter (String paramName, int paramValue)
+
+
+//match on params.name AND range query on params.valueInteger
+List<Experiment> searchByParameterRange (String paramName, int min, int max)
+
+
+// AND match on several params.name AND params.valueString/Integer
+List<Experiment> searchByParameters (GenericParam[] params)
+
+
+//searches in params.valueString OR params.attributes.value
+List<Experiment> search(String value)
+
+
+//searches in params.attributes.name AND params.atributes.value
+List<Experiment> searchByAttribute(String attrName, String attrValue)
+
+```
