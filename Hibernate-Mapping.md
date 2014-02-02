@@ -14,7 +14,7 @@
  * Hardware, Software, Disease, Pharmaceutical, Weather, Temperaure, Digitization, ProjectType. 
  * They are represented as GenericParameter with structure:
 
-`
+```
 { 
   "name": "hardware/software/etc...", 
   "valueString": "textual value if applicable for this parameter", 
@@ -27,7 +27,7 @@
 
   ] }
 
-`
+```
 
 **Where does it join together?**
 * As you can see, some Experiment data are stored in relational database (through hibernate) and some of them are in Elasticsearch.
