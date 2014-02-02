@@ -16,3 +16,80 @@
 <elasticsearch:repositories base-package="cz.zcu.kiv.eegdatabase.data.nosql.repositories" />
 
 ```
+* development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
+* One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
+```
+POST http://eeg2.kiv.zcu.cz:9200/eegportal
+{
+  "settings": {
+    "index": {
+      "number_of_shards": 5,
+      "number_of_replicas": 0
+    },
+    "analysis": {
+      "analyzer": {
+        "experiment_param_value_analyzer": {
+          "type": "custom",
+          "tokenizer": "whitespace",
+          "filter": [
+            "lowercase",
+            "stop",
+            "asciifolding",
+            "edge_ngram"
+          ]
+        }
+      },
+      "filter": {
+        "edge_ngram": {
+          "type": "edge_ngram",
+          "min_gram": 2,
+          "max_gram": 20
+        }
+      }
+    }
+  }
+}
+```
+and then mapping for experiment type
+```
+PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
+{
+  "experiment": {
+    "properties": {
+      "experimentId": {
+        "type": "string"
+      },
+      "groupId": {
+        "type": "integer"
+      },
+      "params": {
+        "type": "nested",
+        "properties": {
+          "attributes": {
+            "type": "nested",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string",
+                "index_analyzer": "experiment_param_value_analyzer"
+              }
+            }
+          },
+          "name": {
+            "type": "string"
+          },
+          "valueInteger": {
+            "type": "integer"
+          },
+          "valueString": {
+            "type": "string",
+            "index_analyzer": "experiment_param_value_analyzer"
+          }
+        }
+      }
+    }
+  }
+}
+```
