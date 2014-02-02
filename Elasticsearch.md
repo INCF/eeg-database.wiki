@@ -24,7 +24,6 @@ todo (interceptor, Experiment+ExperimentElastic classes...)
 
 ## Database setup
 
-* 
 * Development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
 * One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
 ```
