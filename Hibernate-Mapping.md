@@ -34,4 +34,4 @@
 * As you can see, some Experiment data are stored in relational database (through hibernate) and some of them are in Elasticsearch.
 * Pairing of these entities is accomplished in so-called [Interceptor](https://github.com/INCF/eeg-database/blob/master/src/main/java/cz/zcu/kiv/eegdatabase/data/nosql/ElasticSynchronizationInterceptor.java). During Experiment entity load process, it takes its hibernate id and fetches appropriate document form elasticsearch and merges them (id in elastic corresponds with the one in hibernate). During entity flush, it saves desired parameters into elastic. Pure Magic :).
 
-*Now this class also does synchronization of "old" relational parameters and new Generic style parameters. After the migration is completed, this sync code should be removed.
+* Now this class also does synchronization of "old" relational parameters and new Generic style parameters. After the migration is completed, this sync code should be removed.
