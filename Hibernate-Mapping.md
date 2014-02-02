@@ -24,8 +24,9 @@
     {
       "name": "some name",
       "value": "some value"
-
-  ] }
+    }
+  ] 
+}
 
 ```
 
