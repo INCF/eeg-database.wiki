@@ -8,6 +8,7 @@
 * There exists a chance, that you might encounter some of remaining pieces of dead code ( ScenarioSchemaType DAOs, facades etc.). Feel free to clean it.
 
 ## Usage of nosql database
+* details in [[Elasticsearch]]
 * Some experiment properties are being migrated to nosql database (Elasticsearch). New "GenericParameter" was introduced to encapsulate all (well, at least most) of the existing parameters. 
 * Migrated properties: 
  * Hardware, Software, Disease, Pharmaceutical, Weather, Temperaure, Digitization, ProjectType. 
