@@ -55,6 +55,8 @@ POST http://eeg2.kiv.zcu.cz:9200/eegportal
 and then mapping for experiment type
 ```
 PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
+```
+```json
 {
   "experiment": {
     "properties": {
