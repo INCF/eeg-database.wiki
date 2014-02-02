@@ -14,9 +14,16 @@
   <constructor-arg name="client" ref="client"/>
 </bean>	
 <elasticsearch:repositories base-package="cz.zcu.kiv.eegdatabase.data.nosql.repositories" />
-
 ```
-* development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
+
+## How are elasticsearch and hibernate entities connected
+
+todo (interceptor, Experiment+ExperimentElastic classes...)
+
+## Database setup
+
+* 
+* Development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
 * One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
 ```
 POST http://eeg2.kiv.zcu.cz:9200/eegportal
@@ -97,3 +104,19 @@ PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
   }
 }
 ```
+
+**Those mappings and custom analyzers MUST BE SET BEFORE anything is inserted into ES (into specific index).**
+Changes to index mappings or adding custom analyzers on a running cluster is a problem and usually all data has to be reindexed (= **DELETED** and application must insert them somehow again). Elasticsearch doesn't handle this internally. It is one of the most annoying things, but it is as it is, just get over it :)
+
+
+
+## Elasticsearch migration (synchronization)
+* Ive heard there are some teams working on some kind of offline sync/backup/whatever. This might come handy:
+https://github.com/jprante/elasticsearch-knapsack
+https://github.com/crate/elasticsearch-inout-plugin
+https://github.com/mallocator/Elasticsearch-Exporter
+
+http://www.elasticsearch.org/blog/introducing-snapshot-restore/
+
+* I have personally tested the Elasticsearch-Exporter (a nodejs module that dumps whole index into one file that can be re-imported on another machine) - useful during changes in mapping and reindexing whole data. 
+
