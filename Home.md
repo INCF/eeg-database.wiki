@@ -10,4 +10,5 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Zakladni informace pro vyvojare : [[Wicket-devel]]
 * Zakladni pravidla pro vyvojare (CZECH ONLY):  [[Basic rules]]
 * Mapovani hibernate (ENG): [[Hibernate Mapping]]
+* Elasticsearch usage (ENG): [[Elasticsearch]]
 * File header template: [[File Header]]
