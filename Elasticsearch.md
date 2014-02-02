@@ -8,7 +8,7 @@
 
 * Connection strings are stored in WEB-INF/project.properties.
 * Beans related to elasticsearch are defined in WEB-INF/persistence.xml
-```
+```xml
 <elasticsearch:transport-client id="client" cluster-name="${elasticsearch.clusterName}" cluster-nodes="${elasticsearch.url}" />
 <bean name="elasticsearchTemplate" class="org.springframework.data.elasticsearch.core.ElasticsearchTemplate">
   <constructor-arg name="client" ref="client"/>
