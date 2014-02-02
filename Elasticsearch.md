@@ -112,11 +112,10 @@ Changes to index mappings or adding custom analyzers on a running cluster is a p
 
 ## Elasticsearch migration (synchronization)
 * Ive heard there are some teams working on some kind of offline sync/backup/whatever. This might come handy:
-https://github.com/jprante/elasticsearch-knapsack
-https://github.com/crate/elasticsearch-inout-plugin
-https://github.com/mallocator/Elasticsearch-Exporter
-
-http://www.elasticsearch.org/blog/introducing-snapshot-restore/
+* * https://github.com/jprante/elasticsearch-knapsack
+* * https://github.com/crate/elasticsearch-inout-plugin
+* * https://github.com/mallocator/Elasticsearch-Exporter
+* * http://www.elasticsearch.org/blog/introducing-snapshot-restore/
 
 * I have personally tested the Elasticsearch-Exporter (a nodejs module that dumps whole index into one file that can be re-imported on another machine) - useful during changes in mapping and reindexing whole data. 
 
