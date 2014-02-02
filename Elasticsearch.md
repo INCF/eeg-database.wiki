@@ -167,26 +167,37 @@ Sample experimet (so we know what are we talking about):
 Methods:
 ```java
 //searches in params.name AND params.valueString 
+//use case: Give me all experiments, where "hardware" is "wooden chair"
 List<Experiment> searchByParameter (String paramName, String paramValue)
 
 
 //searches in params.name AND params.valueInteger
+//use case: Give me all experiments, where "temperature" is "30"
 List<Experiment> searchByParameter (String paramName, int paramValue)
 
 
 //match on params.name AND range query on params.valueInteger
+//use case: Give me all experiments, where "temperature" is betweet "20" and "80"
 List<Experiment> searchByParameterRange (String paramName, int min, int max)
 
 
 // AND match on several params.name AND params.valueString/Integer
+//use case: Give me all experiments, where "software" is "corel" AND "hardware" is "wooden chair" AND "disease" is "blindness"
 List<Experiment> searchByParameters (GenericParam[] params)
 
 
 //searches in params.valueString OR params.attributes.value
+//use case: Give me all experiments, where "RJ45" is involved (either in parameter value OR in parameter additional attribute.
 List<Experiment> search(String value)
 
 
+/*
+  These queries are more complicated as they are in nested.nested object, so thats why only one basic query is written for now
+*/
 //searches in params.attributes.name AND params.atributes.value
 List<Experiment> searchByAttribute(String attrName, String attrValue)
+
+
+
 
 ```
