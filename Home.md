@@ -12,3 +12,4 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Mapovani hibernate (ENG): [[Hibernate Mapping]]
 * Elasticsearch usage (ENG): [[Elasticsearch]]
 * File header template: [[File Header]]
+* Metadata model: [[(Meta)Data model]]
