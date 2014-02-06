@@ -185,6 +185,10 @@ List<Experiment> searchByParameterRange (String paramName, int min, int max)
 //use case: Give me all experiments, where "software" is "corel" AND "hardware" is "wooden chair" AND "disease" is "blindness"
 List<Experiment> searchByParameters (GenericParam[] params)
 
+// AND match on several params.name AND params.valueString/Integer
+//use case: Give me all experiments, where "software" is "corel" AND "hardware" is "wooden chair" AND "disease" is not "blindness"
+List<Experiment> searchByParameters (GenericParam[] contains, GenericParam[] notContains)
+
 
 //searches in params.valueString OR params.attributes.value
 //use case: Give me all experiments, where "RJ45" is involved (either in parameter value OR in parameter additional attribute.
