@@ -13,4 +13,4 @@ just run `git pull origin --rebase` instead of just `git pull origin`.
 **HARDER SOLUTION**
 if have you already created the commit and git rejects it, you can `git reset head~1` (the number depends on how many commits have you created locally) to revert the commit (and move changes to unstaged area), then you can `git stash` your changes, do proper `git pull` and finally `git pop` and `git commit` your changes on the TOP of the index.
 
-Creating merge commits between two branches (i.e. master and your thematical branch) is bad too but it requires a little bit of advanced skills (git rebase) so either learn something on your own or forget about it
+Creating merge commits between two branches (i.e. master and your thematical branch) is bad too but it requires a little bit of advanced skills (git rebase) and im not explaining it here. Learn something on your own.
