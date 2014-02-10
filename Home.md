@@ -8,7 +8,7 @@ If you are at first time here, please click on "Watch" button above. This projec
 
 * Zakladni infromace o technologii Wicket : [[Wicket-workspace]]
 
-* How to work with git : [[Howto-git]]
+* How to work with git : [[How-to-work-with-git]]
 
 * Zakladni informace pro vyvojare : [[Wicket-devel]]
 * Zakladni pravidla pro vyvojare (CZECH ONLY):  [[Basic rules]]
