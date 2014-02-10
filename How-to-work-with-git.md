@@ -8,4 +8,4 @@ read this: http://randyfay.com/content/avoiding-git-disasters-gory-story - espec
 http://cl.ly/image/2G2S000J2q2f - left screen creates new commit and pushes it, while right one makes new commit too and tries to push it as well. However git denies it and tells you to run pull. So you do it and viola - BAD mergecommit is there. http://cl.ly/image/2N3R3n053L1C 
 
 **EASIEST SOLUTION**
-just run git pull origin --rebase instead of just git pull origin. 
+just run `git pull origin --rebase` instead of just `git pull origin`. 
