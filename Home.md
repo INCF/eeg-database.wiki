@@ -14,6 +14,6 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Zakladni pravidla pro vyvojare (CZECH ONLY):  [[Basic rules]]
 * Mapovani hibernate (ENG): [[Hibernate Mapping]]
 * Elasticsearch usage (ENG): [[Elasticsearch]]
-* Elasticsearch analysis example [[ES-example]]
+* Elasticsearch analysis example https://gist.github.com/bydga/9021583
 * File header template: [[File Header]]
 * Metadata model: [[(Meta)Data model]]
