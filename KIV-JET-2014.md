@@ -12,3 +12,9 @@
 
 ## GIT 
 * branch kivjet2014
+* pull branch : git clone -b kivjet2014 git@github.com:INCF/eeg-database.git
+* git log : zabrazi jednotlive commity
+* git checkout -b "branch" : prepina branche - nebude potreba
+* git pull --rebase : stahne zmeny na lokal a provede merge
+* git push origin kivjet2014 : nahraje zmeny na repo do branche, melo by fungovat i bez specifikace branche
+* git commit -m "message" : commit se zpravou
