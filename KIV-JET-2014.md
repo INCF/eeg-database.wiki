@@ -21,3 +21,6 @@
 
 ## Dulezite
 Commituji se jen funkcni prirustky ktere je mozne pres maven spustit a aplikace bezi a tak nak funguje. Zadny ze zapnu maven a nenabehne mi aplikace jen protoze mate neco rozdelano.
+
+## Spusteni portalu
+* mvn jetty:run-war > nastartuje jetty a pobezi na url http://localhost:8080/home-page
