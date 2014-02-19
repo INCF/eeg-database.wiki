@@ -1,5 +1,3 @@
-# KIV / JET 2014
-
 ## Tym
 * Jakub Rinkes
 * Jan Moulis
@@ -11,5 +9,6 @@
 * modul History - historie cinnosti na portale
 * modul Admin - administrativni sekce
 
-## GIT branch kivjet2014
+## GIT 
+* branch kivjet2014
 
