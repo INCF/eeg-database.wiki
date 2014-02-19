@@ -1,4 +1,4 @@
-## Tym
+## Team
 * Jakub Rinkes
 * Jan Moulis
 * Vaclav Rajtmajer
