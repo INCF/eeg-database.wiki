@@ -7,8 +7,14 @@
 
 ## Zadani
 * modul Articles - clanky
+* * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
 * modul History - historie cinnosti na portale
+* * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
 * modul Admin - administrativni sekce
+* * uzamknout/odemknout uzivatelsky ucet
+* * uzamknout/odemknout vyzkumnou skupinu
+* * editace uzivatele i s heslem
+* * editace roli uzivatele vzhledem k systemu nebo vyzkumne skupine
 
 ## GIT 
 * branch kivjet2014
