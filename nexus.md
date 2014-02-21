@@ -6,7 +6,7 @@ A repository "releases" is prepared for released libraries. You can create a new
 
 To use your arfifact you need to do following.
 
-1. Add a plugin configuration to your pom.xml
+1.  Add a plugin configuration to your pom.xml
 ```
 <build>
   <plugins>
@@ -24,7 +24,7 @@ To use your arfifact you need to do following.
   </build>
 ```
 
-2. Add a plugin repository
+1. Add a plugin repository
 ```
   <pluginRepositories>
   <!-- Local repository for plugins not available in public repos -->
@@ -36,7 +36,7 @@ To use your arfifact you need to do following.
  <pluginRepositories>
 ```
 
-3. Add a repository
+1. Add a repository
 
 ```
     <repositories>
