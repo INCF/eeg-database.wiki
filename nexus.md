@@ -1,4 +1,4 @@
-<syntaxhighlight lang="xml">
+```
 <build>
   <plugins>
     <plugin>
@@ -13,4 +13,4 @@
       </plugin>
     </plugins>
   </build>
-</syntaxhighlight>
+</syntaxhighlight>```
