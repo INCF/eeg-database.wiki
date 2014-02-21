@@ -1,4 +1,5 @@
-`<build>
+<syntaxhighlight lang="xml">
+<build>
   <plugins>
     <plugin>
      <groupId>org.sonatype.plugins</groupId>
@@ -11,4 +12,5 @@
         </configuration>
       </plugin>
     </plugins>
-  </build>`
+  </build>
+</syntaxhighlight>
