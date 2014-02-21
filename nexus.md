@@ -6,7 +6,7 @@ A repository "releases" is prepared for released libraries. You can create a new
 
 To use your arfifact you need to do following.
 
-1.  Add a plugin configuration to your pom.xml
+Add a plugin configuration to your pom.xml
 ```
 <build>
   <plugins>
@@ -24,7 +24,7 @@ To use your arfifact you need to do following.
   </build>
 ```
 
-1. Add a plugin repository
+Add a plugin repository
 ```
   <pluginRepositories>
   <!-- Local repository for plugins not available in public repos -->
@@ -36,8 +36,7 @@ To use your arfifact you need to do following.
  <pluginRepositories>
 ```
 
-1. Add a repository
-
+Add a repository
 ```
     <repositories>
         <!-- Local repository for in-house libs and jars not available in public repos -->
@@ -47,3 +46,13 @@ To use your arfifact you need to do following.
         </repository>
     </repositories>
 ```
+
+Finally, you can add a dependency to the artefact you created (A demonstration artefact "test" was created).  
+
+    <dependencies>
+        <dependency>
+            <groupId>test</groupId>
+            <artifactId>test</artifactId>
+            <version>1.0</version>
+        </dependency>
+    </dependencies>
