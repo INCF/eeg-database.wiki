@@ -6,25 +6,8 @@ A repository "releases" is prepared for released libraries. You can create a new
 
 To use your arfifact you need to do following.
 
-Add a plugin configuration to your pom.xml
-```
-<build>
-  <plugins>
-    <plugin>
-     <groupId>org.sonatype.plugins</groupId>
-      <artifactId>nexus-staging-maven-plugin</artifactId>
-        <version>1.5.1</version>
-        <extensions>true</extensions>
-        <configuration>
-          <serverId>local-nexus</serverId>
-            <nexusUrl>http://eeg.kiv.zcu.cz:8081/nexus/</nexusUrl>
-        </configuration>
-      </plugin>
-    </plugins>
-  </build>
-```
 
-Add a plugin repository
+Add a plugin repository to your pom.xml
 ```
   <pluginRepositories>
   <!-- Local repository for plugins not available in public repos -->
@@ -33,7 +16,7 @@ Add a plugin repository
       <url>http://eeg.kiv.zcu.cz:8081/nexus/content/repositories/releases/</url>
     </pluginRepository>
     <!-- java.net (for maven-processor-plugin) -->
- <pluginRepositories>
+ </pluginRepositories>
 ```
 
 Add a repository
@@ -47,7 +30,7 @@ Add a repository
     </repositories>
 ```
 
-Finally, you can add a dependency to the artefact you created (A demonstration artefact "test" was created).  
+Finally, you can add a dependency to the artifact you created (A demonstration artifact "test" was created).  
 
     <dependencies>
         <dependency>
