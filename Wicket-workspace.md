@@ -1,6 +1,6 @@
-![Wicket 6.14.0](http://wicket.apache.org/css/logo.png)
+![Wicket](http://wicket.apache.org/css/logo.png)
 
-##Wicket
+##Wicket 6.14.0
 * Wicket Home page (http://wicket.apache.org/).
 * Wicket JIRA( issues , bugs ) (https://issues.apache.org/jira/browse/WICKET).
 
