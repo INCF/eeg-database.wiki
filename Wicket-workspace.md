@@ -1,11 +1,8 @@
-![Wicket](http://wicket.apache.org/css/logo.png)
+![Wicket 6.14.0](http://wicket.apache.org/css/logo.png)
 
 ##Wicket
 * Wicket Home page (http://wicket.apache.org/).
 * Wicket JIRA( issues , bugs ) (https://issues.apache.org/jira/browse/WICKET).
-
-##Examples
-* Wicket Example Library (http://www.wicket-library.com/wicket-examples/index.html) **!!! recommend to see !!!**
 
 ##Development
 ### Web
@@ -16,7 +13,7 @@
 
 ### Book
 * Wicket in Action - start and introduce Wicket Framework (structure, pages, example is e-shop).
-* Wicket GUIDE - Free guide for Wicket framework. https://code.google.com/p/wicket-guide/
+* Wicket GUIDE - Free guide for Wicket framework. http://wicket.apache.org/start/userguide.html
 * Wicket Cookbook - features, utilities, better ways how to use Wicket. Nothing for newbie.
 
 
