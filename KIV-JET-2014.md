@@ -21,7 +21,7 @@
 * <a href='http://postimg.org/image/k1kjvt1ff/' target='_blank'><img src='http://s25.postimg.org/k1kjvt1ff/Screenshot_2014_03_03_21_37_04.jpg' border='0' alt="Screenshot 2014 03 03 21 37 04" /></a>
 
 * Add Article Comment 
-* <a href='http://postimage.org/' target='_blank'><img src='http://s25.postimg.org/5jncnta4f/Screenshot_2014_03_03_21_36_56.png' border='0' alt="Screenshot 2014 03 03 21 36 56" /></a><br /><a target='_blank' href='http://postimage.org/app.php'>screenshot studio</a><br /><br />
+* <a href='http://postimg.org/image/jq33j1kzf/' target='_blank'><img src='http://s25.postimg.org/jq33j1kzf/Screenshot_2014_03_03_21_36_56.jpg' border='0' alt="Screenshot 2014 03 03 21 36 56" /></a>
 
 ### modul History - historie cinnosti na portale: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
