@@ -9,12 +9,11 @@
 ### modul Articles - clanky: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
 * All Articles
-![All Articles](http://s25.postimg.org/qzoo1qzjz/Screenshot_2014_03_03_21_05_18.png)
 <a href='http://postimg.org/image/xrf34lojf/' target='_blank'><img src='http://s25.postimg.org/xrf34lojf/Screenshot_2014_03_03_21_06_28.jpg' border='0' alt="Screenshot 2014 03 03 21 06 28" /></a>
 
-* <a href='http://postimg.org/image/r28jol37f/' target='_blank'><img src='http://s25.postimg.org/r28jol37f/Screenshot_2014_03_03_21_06_37.jpg' border='0' alt="Screenshot 2014 03 03 21 06 37" /></a>
+* Article Settings <a href='http://postimg.org/image/r28jol37f/' target='_blank'><img src='http://s25.postimg.org/r28jol37f/Screenshot_2014_03_03_21_06_37.jpg' border='0' alt="Screenshot 2014 03 03 21 06 37" /></a>
 
-* <a href='http://postimg.org/image/lfc6r40or/' target='_blank'><img src='http://s25.postimg.org/lfc6r40or/Screenshot_2014_03_03_21_06_44.jpg' border='0' alt="Screenshot 2014 03 03 21 06 44" /></a>
+* Add new Article <a href='http://postimg.org/image/lfc6r40or/' target='_blank'><img src='http://s25.postimg.org/lfc6r40or/Screenshot_2014_03_03_21_06_44.jpg' border='0' alt="Screenshot 2014 03 03 21 06 44" /></a>
 
 ### modul History - historie cinnosti na portale: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
