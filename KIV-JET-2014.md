@@ -8,8 +8,12 @@
 ## Zadani
 ### modul Articles - clanky: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
+* All Articles
+<a href='http://postimg.org/image/xrf34lojf/' target='_blank'><img src='http://s25.postimg.org/xrf34lojf/Screenshot_2014_03_03_21_06_28.jpg' border='0' alt="Screenshot 2014 03 03 21 06 28" /></a>
 
+* <a href='http://postimage.org/' target='_blank'><img src='http://s25.postimg.org/nimlys0hr/Screenshot_2014_03_03_21_06_37.png' border='0' alt="Screenshot 2014 03 03 21 06 37" /></a><br /><a target='_blank' href='http://postimage.org/app.php'>print screen windows</a><br /><br />
 
+* <a href='http://postimg.org/image/lfc6r40or/' target='_blank'><img src='http://s25.postimg.org/lfc6r40or/Screenshot_2014_03_03_21_06_44.jpg' border='0' alt="Screenshot 2014 03 03 21 06 44" /></a>
 
 ### modul History - historie cinnosti na portale: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
