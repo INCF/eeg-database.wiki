@@ -9,6 +9,7 @@
 ### modul Articles - clanky: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
 * All Articles
+![All Articles](http://postimg.org/image/xrf34lojf/)
 <a href='http://postimg.org/image/xrf34lojf/' target='_blank'><img src='http://s25.postimg.org/xrf34lojf/Screenshot_2014_03_03_21_06_28.jpg' border='0' alt="Screenshot 2014 03 03 21 06 28" /></a>
 
 * <a href='http://postimg.org/image/r28jol37f/' target='_blank'><img src='http://s25.postimg.org/r28jol37f/Screenshot_2014_03_03_21_06_37.jpg' border='0' alt="Screenshot 2014 03 03 21 06 37" /></a>
