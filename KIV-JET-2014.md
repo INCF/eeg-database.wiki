@@ -48,6 +48,7 @@
 * git pull --rebase : stahne zmeny na lokal a provede merge
 * git push origin kivjet2014 : nahraje zmeny na repo do branche, melo by fungovat i bez specifikace branche
 * git commit -m "message" : commit se zpravou
+* magic rebase trick: git rebase -s recursive -X theirs BRANCH
 
 ## Dulezite
 Commituji se jen funkcni prirustky ktere je mozne pres maven spustit a aplikace bezi a tak nak funguje. Zadny ze zapnu maven a nenabehne mi aplikace jen protoze mate neco rozdelano.
