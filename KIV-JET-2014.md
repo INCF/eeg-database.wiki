@@ -51,7 +51,7 @@
 * magic rebase trick: git rebase -s recursive -X theirs BRANCH
 
 ## GIT navod
-* stazeni projektu z repositare se dela pomoci prikazu: "git clone url", kde url je ssh nebo http url na projekt.
+* stazeni projektu z repositare se dela pomoci prikazu: "git clone url", kde url je ssh nebo http url na projekt. Projekt je stazen do aktualniho adresare ze ktereho je prikaz spusten a vytvori slozku s projektem.
 * zobrazeni zmen v projektu a seznam commitu: "git log".
 * pro stazeni aktualnich zmen ze serveru do lokalniho projektu: "git pull --rebase".
 * "git status" zobrazuje necommitnute zmeny.
