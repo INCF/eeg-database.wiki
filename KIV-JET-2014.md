@@ -50,6 +50,19 @@
 * git commit -m "message" : commit se zpravou
 * magic rebase trick: git rebase -s recursive -X theirs BRANCH
 
+## GIT navod
+* stazeni projektu z repositare se dela pomoci prikazu: "git clone url", kde url je ssh nebo http url na projekt.
+* zobrazeni zmen v projektu a seznam commitu: "git log".
+* pro stazeni aktualnich zmen ze serveru do lokalniho projektu: "git pull --rebase".
+* "git status" zobrazuje necommitnute zmeny.
+* pred commitem je nutne pridat soubory do commitu, obvykly postup je zobrazit si soubory pres "git status" a pak pres prikaz "git add file" pridat jednotlive file nebo slozky do commitu.
+* commit se provadi prikazem 'git commit -m "zprava"' kde zprava je popis commitu. Po tomto prikazu jsou uz zmeny commitnute ale jen lokalne.
+* pro ulozeni lokalnich commitu na server je nutne je tam pushnout prikazem "git push origin master". Master je oznaceni zakladni branche. Jine branche asi pouzivat nebudem.
+* pokud chceme odstranit soubor z repositare nebo prejmenovat obvykle to ve statusu pak vypada ze jsme jeden vytvorili a druhej odstranili. ten co se tvari ze je odstranenej smazeme prikazem "git rm file", kde file je url k souboru. Soubor se s gitu odstrani a uz se prejmenovani nebo presun tvari jako presun. Nebo se soubor odstrani z repositare.
+* pokud potrebujeme vzit nejake nase zmeny v souboru zpet nebo se vratit na verzi souboru pred zmenami co jsme provedli. Provadi se to pres "git checkout file" a lokalni zmena v souboru bude odstranena a soubor se vrati do puvodniho stavu po poslednim commitu.
+* mergovani zmen ktere neprovede sam git. Obcas se stane ze sam git neprovede zmeny spravne nebo si nevi rady a je na uzivateli aby rozhodl co je co. Obvykle to v tom souboru pak vypada ze v tom souboru jsou obe zmeny oznacene ktera je ze serveru a ktera je lokalni a uzivatel vybere ktera zmena plati nebo jak to ma byt spravne a pak je nutne tento merge kdyz je hotovy commitnout.
+* **cela prace s gitem je trosku tricky a obcas az moc slozita. snad nebudem mit naky problem. Kdyby byl problem s necim tak mi pisnete. At s tim moc nevalcite.** 
+
 ## Dulezite
 Commituji se jen funkcni prirustky ktere je mozne pres maven spustit a aplikace bezi a tak nak funguje. Zadny ze zapnu maven a nenabehne mi aplikace jen protoze mate neco rozdelano.
 
