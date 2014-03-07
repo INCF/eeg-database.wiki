@@ -8,6 +8,9 @@
 ## Zadani
 ### modul Articles - clanky: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
+
+***
+
 * **All Articles - Hotovo**
 * opraveno: nefunkcni zmena nadpisu dle zobrazeni obsahu stranky.
 * upraveno: page navigation styl prozatim upraven ( pracovni verze ).
@@ -36,14 +39,23 @@
 
 ### modul History - historie cinnosti na portale: 
 * prepis puvodni funkcnosti a vzhledu z Spring MVC + JSP do Wicket framework.
-* Daily History 
+
+***
+
+* **Daily History** 
 * <a href='http://postimg.org/image/b6f47jn97/' target='_blank'><img src='http://s25.postimg.org/b6f47jn97/Screenshot_2014_03_03_21_04_56.jpg' border='0' alt="Screenshot 2014 03 03 21 04 56" /></a>
 
-* Weekly History 
+***
+
+* **Weekly History** 
 * <a href='http://postimg.org/image/wjwjyn917/' target='_blank'><img src='http://s25.postimg.org/wjwjyn917/Screenshot_2014_03_03_21_05_08.jpg' border='0' alt="Screenshot 2014 03 03 21 05 08" /></a>
 
-* Monthly History 
+***
+
+* **Monthly History** 
 * <a href='http://postimg.org/image/lo9rh1dh7/' target='_blank'><img src='http://s25.postimg.org/lo9rh1dh7/Screenshot_2014_03_03_21_05_18.jpg' border='0' alt="Screenshot 2014 03 03 21 05 18" /></a>
+
+***
 
 ### modul Admin - administrativni sekce
 * uzamknout/odemknout uzivatelsky ucet
