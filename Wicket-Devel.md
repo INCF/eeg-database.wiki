@@ -11,8 +11,9 @@
  * SECURITY stranek a pristupy na ne. Dost se zamichavaj ROLE a GROUP ROLE. Az na konci meho projektu jsem si vsiml ze experimenter neni ROLE_EXPERIMENTER ale GROUP_ROLE_ADMIN nebo GROUP_ROLE_EXPERIMENTER. A group role se ziskavaj pres SecurityFacade. Mozny vylepseni pro zabezpeceni stranek je neptat se na strance jestli mam prislusne group role ale mit role a group role uz pripraveny v session a pridat group role do anotaci v hlavickach stranky. Tim se vyresi jejich viditelnost v menu a zaroven se bude lepe resit zabezpeceni stranek.
 
 ## OPSWI
+* // TODO create own captcha component with using this captcha service.
 * register page: zlobi calendar. DONE
-* register page: zlobi captcha. ??? http://www.mkyong.com/wicket/how-do-integrate-kaptcha-in-wicket-solution/ ???
+* register page: zlobi captcha. DONE
 * entity: pro všechny equals ???
 * security: dodat group prava do session
 * spring: prepracovat contexty tak aby bezel jen 1.
