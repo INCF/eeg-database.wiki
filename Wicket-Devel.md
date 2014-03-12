@@ -10,6 +10,12 @@
  * Vsechny konstanty pouzite nekde v projektu do CoreConstants nebo do pomocnych trid.
  * SECURITY stranek a pristupy na ne. Dost se zamichavaj ROLE a GROUP ROLE. Az na konci meho projektu jsem si vsiml ze experimenter neni ROLE_EXPERIMENTER ale GROUP_ROLE_ADMIN nebo GROUP_ROLE_EXPERIMENTER. A group role se ziskavaj pres SecurityFacade. Mozny vylepseni pro zabezpeceni stranek je neptat se na strance jestli mam prislusne group role ale mit role a group role uz pripraveny v session a pridat group role do anotaci v hlavickach stranky. Tim se vyresi jejich viditelnost v menu a zaroven se bude lepe resit zabezpeceni stranek.
 
+## OPSWI
+* register page: zlobi captcha a calendar.
+* entity: pro všechny equals ???
+* security: dodat group prava do session
+* spring: prepracovat contexty tak aby bezel jen 1.
+
 
 ##EEG Old Portal - git branch
  * puvodni verze portalu pred nastupem technologie Wicket. 
