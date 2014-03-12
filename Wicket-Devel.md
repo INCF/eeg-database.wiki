@@ -14,6 +14,7 @@
 * // TODO create own captcha component with using this captcha service.
 * register page: zlobi calendar. DONE
 * register page: zlobi captcha. DONE
+* obecne: vyjimky atd skryty za internal error page. pri development modu se neskryvaji. DONE
 * entity: pro všechny equals ???
 * security: dodat group prava do session
 * spring: prepracovat contexty tak aby bezel jen 1.
