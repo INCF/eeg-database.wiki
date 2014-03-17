@@ -4,6 +4,10 @@
 * Václav Rajtmajer, A13N0122P, vaclav.rajtmajer@gmail.com
 * Kamil Rendl, A13N0123P, rendlk@students.zcu.cz
 
+## Schuzka
+* FB/LinkedIn login, app.domain na produkcni
+* smtp neni dostupnej
+* poznamky ke strankam
 
 ## Zadani
 ### modul Articles - clanky: 
