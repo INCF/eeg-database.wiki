@@ -27,6 +27,7 @@
 
 * **Add new Article** 
 * dotaz: kdo muze pridavat, jen group admin nebo i experimenter ???
+* Text area : chybi !  setEscapeStringModel  !
 * <a href='http://postimg.org/image/lfc6r40or/' target='_blank'><img src='http://s25.postimg.org/lfc6r40or/Screenshot_2014_03_03_21_06_44.jpg' border='0' alt="Screenshot 2014 03 03 21 06 44" /></a>
 
 ***
