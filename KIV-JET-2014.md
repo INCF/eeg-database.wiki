@@ -77,6 +77,7 @@
 * git push origin kivjet2014 : nahraje zmeny na repo do branche, melo by fungovat i bez specifikace branche
 * git commit -m "message" : commit se zpravou
 * magic rebase trick: git rebase -s recursive -X theirs BRANCH
+* po rebase vsichni ostatni: git checkout master; git branch -D kivjet2014; git checkout kivjet2014;
 
 ## GIT navod
 * stazeni projektu z repositare se dela pomoci prikazu: "git clone url", kde url je ssh nebo http url na projekt. Projekt je stazen do aktualniho adresare ze ktereho je prikaz spusten a vytvori slozku s projektem.
