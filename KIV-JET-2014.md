@@ -6,7 +6,6 @@
 
 ## Schuzka
 * FB/LinkedIn login, app.domain na produkcni
-* smtp neni dostupnej
 * poznamky ke strankam
 
 ## Zadani
