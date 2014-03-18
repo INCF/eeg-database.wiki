@@ -21,6 +21,7 @@
 * test database : drop datafiles z testovani velkych souboru {I.}
 * generic parameter : pripravit panel pro generic parametr {II.}
 * FB/LI login: testovani po migraci na novy server {I.}
+* bug: ListPersonDataProvider : getIterator je tam if co dela sublist ale nevrati ho...mozna exc.
 
 
 ##EEG Old Portal - git branch
