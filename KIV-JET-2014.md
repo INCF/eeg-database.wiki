@@ -39,7 +39,7 @@
 
 ***
 
-* Add Article Comment 
+* **Add Article Comment** 
 * <a href='http://postimg.org/image/jq33j1kzf/' target='_blank'><img src='http://s25.postimg.org/jq33j1kzf/Screenshot_2014_03_03_21_36_56.jpg' border='0' alt="Screenshot 2014 03 03 21 36 56" /></a>
 
 ### modul History - historie cinnosti na portale: 
