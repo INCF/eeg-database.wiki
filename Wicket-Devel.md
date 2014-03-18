@@ -15,7 +15,7 @@
 * register page: zlobi calendar. DONE
 * register page: zlobi captcha. DONE
 * obecne: vyjimky atd skryty za internal error page. pri development modu se neskryvaji. DONE
-* entity: pro všechny equals {III.}
+* entity: pro všechny equals + hashcore pres ID {III.}
 * security: dodat group prava do session {II.} 
 * spring: prepracovat contexty tak aby bezel jen 1. {I.}
 * test database : drop datafiles z testovani velkych souboru {I.}
