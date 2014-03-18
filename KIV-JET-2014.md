@@ -34,7 +34,7 @@
 
 ***
 
-* **View Article **
+* **View Article**
 * <a href='http://postimg.org/image/k1kjvt1ff/' target='_blank'><img src='http://s25.postimg.org/k1kjvt1ff/Screenshot_2014_03_03_21_37_04.jpg' border='0' alt="Screenshot 2014 03 03 21 37 04" /></a>
 
 ***
