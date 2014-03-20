@@ -1,6 +1,6 @@
 There are two servers where databases are located:
 
- * On both servers ES and PG are installed from repos (apt-get)
+* On both servers ES and PG are installed from repos (apt-get)
  * root login is disabled
  * only private-key authentication allowed, if you need access, contact Petr Jezek and send him your public key (openSSH format)
 
