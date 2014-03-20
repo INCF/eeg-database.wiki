@@ -1,16 +1,16 @@
 There are two servers where databases are located:
 
 * On both servers ES and PG are installed from repos (apt-get)
- * root login is disabled
- * only private-key authentication allowed, if you need access, contact Petr Jezek and send him your public key (openSSH format)
+* root login is disabled
+* only private-key authentication allowed, if you need access, contact Petr Jezek and send him your public key (openSSH format)
 
- * ES: 
+* ES: 
  * config: /etc/elasticsearch/elasticsearch.yml
  * working dir (data dir, logs, plugins): /home/elasticsearch/
  * service: /etc/init.d/elasticsearch
  * start/stop: sudo service elasticsearch start/stop/restart
 
- * PG
+* PG
  * config /etc/postgresql/9.1/main/
  * data dir: /var/lib/postgresql/9.1/main
  * sudo service postgresql start/stop
