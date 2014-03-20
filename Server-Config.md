@@ -10,7 +10,7 @@ There are two servers where databases are located:
  * service: /etc/init.d/elasticsearch
  * start/stop: sudo service elasticsearch start/stop/restart
 
-* PG:
+* PG: 
  * config /etc/postgresql/9.1/main/
  * data dir: /var/lib/postgresql/9.1/main
  * sudo service postgresql start/stop
