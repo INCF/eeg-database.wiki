@@ -19,3 +19,8 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Metadata model: [[(Meta)Data model]]
 * KIV / JET 2014 workspace ( CZECH ONLY ): [[KIV-JET-2014]]
 * How to work with home made libaries: [[nexus]]
+
+
+
+# For Admins
+* server config [[Server-Config]]
