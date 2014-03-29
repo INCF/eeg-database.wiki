@@ -1,10 +1,10 @@
 # Nexus Repository
 
-A custom nexus repository for own libraries was installed at http://eeg.kiv.zcu.cz:8081/nexus web page. In case you need an accees let me know (jezekp [at] kiv [dot] zcu [dot] cz) I will create an account.
+A custom nexus repository for own libraries is installed at http://eeg.kiv.zcu.cz:8081/nexus. In case you need an account let me know (jezekp [at] kiv [dot] zcu [dot] cz) I will create it.
 
-A repository "releases" is prepared for released libraries. You can create a new artifact using "Artifact Upload" tab.
+A repository "releases" is prepared for released libraries. A new artifact can be created by an "Artifact Upload" tab.
 
-To use your arfifact you need to do following.
+To use an artifact you have to do following.
 
 
 Add a plugin repository to your pom.xml
@@ -30,7 +30,7 @@ Add a repository
     </repositories>
 ```
 
-Finally, you can add a dependency to the artifact you created (A demonstration artifact "test" was created).  
+Finally, add a dependency to the artifact you created (a demonstration artifact "test" is presented).  
 
     <dependencies>
         <dependency>
