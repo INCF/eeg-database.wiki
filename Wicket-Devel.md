@@ -22,6 +22,7 @@
 * generic parameter : pripravit panel pro generic parametr {II.}
 * FB/LI login: testovani po migraci na novy server {I.}
 * bug: ListPersonDataProvider : getIterator je tam if co dela sublist ale nevrati ho...mozna exc.
+* mount internal error page.
 
 
 ##EEG Old Portal - git branch
