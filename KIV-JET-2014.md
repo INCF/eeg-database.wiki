@@ -25,6 +25,7 @@
 ***
 
 * **Article Settings** 
+* testovano, DONE
 * <a href='http://postimg.org/image/r28jol37f/' target='_blank'><img src='http://s25.postimg.org/r28jol37f/Screenshot_2014_03_03_21_06_37.jpg' border='0' alt="Screenshot 2014 03 03 21 06 37" /></a>
 
 ***
