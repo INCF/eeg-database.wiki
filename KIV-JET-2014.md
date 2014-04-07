@@ -41,6 +41,7 @@
 * nahled clanku, prace s komentari, pridavani komentaru
 * upraveno: vazby v hibernate pro clanky a komentare, pridany order by annotace a eager fetch pro zanoreny komentare. komentare primo v artiklu jsou lazy ale maji order by.
 * <a href='http://postimg.org/image/k1kjvt1ff/' target='_blank'><img src='http://s25.postimg.org/k1kjvt1ff/Screenshot_2014_03_03_21_37_04.jpg' border='0' alt="Screenshot 2014 03 03 21 37 04" /></a>
+* !!! bug: public article link comment ale nejde commentovat ikdyz je public.
 
 ***
 
