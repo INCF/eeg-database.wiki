@@ -18,9 +18,9 @@
 * entity: pro všechny equals + hashcore pres ID {III.}
 * security: dodat group prava do session {II.} 
 * spring: prepracovat contexty tak aby bezel jen 1. {I.}
-* test database : drop datafiles z testovani velkych souboru {I.}
+* test database : drop datafiles z testovani velkych souboru DONE
 * generic parameter : pripravit panel pro generic parametr {II.}
-* FB/LI login: testovani po migraci na novy server {I.}
+* FB/LI login: testovani po migraci na novy server. POSSIBLE FIX
 * bug: ListPersonDataProvider : getIterator je tam if co dela sublist ale nevrati ho...mozna exc. DONE
 * mount internal error page. DONE
 
