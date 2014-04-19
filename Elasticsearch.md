@@ -25,6 +25,8 @@ todo (interceptor, Experiment+ExperimentElastic classes...)
 ## Database setup
 
 * Development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
+
+* We use elasticsearch version 1.0.1 (http://www.elasticsearch.org/downloads/1-0-1/) - this is essential - the driver included in nexus repository is made for this exact version and usage of any other can lead to unpredicted results. 
 * One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
 ```
 POST http://eeg2.kiv.zcu.cz:9200/eegdatabase
