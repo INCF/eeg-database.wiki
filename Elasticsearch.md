@@ -38,22 +38,26 @@ POST http://eeg2.kiv.zcu.cz:9200/eegportal
     },
     "analysis": {
       "analyzer": {
-        "experiment_param_value_analyzer": {
+        "standard_snowball_analyzer": {
           "type": "custom",
-          "tokenizer": "whitespace",
+          "tokenizer": "standard",
           "filter": [
+            "standard",
             "lowercase",
             "stop",
-            "asciifolding",
-            "edge_ngram"
+            "eeg_synonym",
+            "eng_snowball"
           ]
         }
       },
       "filter": {
-        "edge_ngram": {
-          "type": "edge_ngram",
-          "min_gram": 2,
-          "max_gram": 20
+        "eng_snowball": {
+          "type": "snowball",
+          "language": "English"
+        },
+        "eeg_synonym": {
+          "type": "synonym",
+          "synonyms_path": "/home/elasticsearch/synonyms.txt"
         }
       }
     }
@@ -67,6 +71,7 @@ PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
 ```json
 {
   "experiment": {
+    "dynamic": "strict",
     "properties": {
       "experimentId": {
         "type": "string"
@@ -85,19 +90,21 @@ PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
               },
               "value": {
                 "type": "string",
-                "index_analyzer": "experiment_param_value_analyzer"
+                "analyzer": "standard_snowball_analyzer"
+
               }
             }
           },
           "name": {
-            "type": "string"
+            "type": "string",
+            "index": "not_analyzed"
           },
           "valueInteger": {
-            "type": "integer"
+            "type": "double"
           },
           "valueString": {
             "type": "string",
-            "index_analyzer": "experiment_param_value_analyzer"
+                "analyzer": "standard_snowball_analyzer"
           }
         }
       }
