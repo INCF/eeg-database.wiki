@@ -27,7 +27,7 @@ todo (interceptor, Experiment+ExperimentElastic classes...)
 * Development database now runs on eeg2.kiv.zcu.cz with HEAD plugin installed (https://github.com/mobz/elasticsearch-head)
 * One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
 ```
-POST http://eeg2.kiv.zcu.cz:9200/eegportal
+POST http://eeg2.kiv.zcu.cz:9200/eegdatabase
 ```
 ```json
 {
@@ -66,7 +66,7 @@ POST http://eeg2.kiv.zcu.cz:9200/eegportal
 ```
 and then mapping for experiment type
 ```
-PUT http://eeg2.kiv.zcu.cz:9200/eegportal/experiment/_mapping
+PUT http://eeg2.kiv.zcu.cz:9200/eegdatabase/experiment/_mapping
 ```
 ```json
 {
