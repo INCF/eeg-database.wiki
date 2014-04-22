@@ -81,6 +81,9 @@ PUT http://eeg2.kiv.zcu.cz:9200/eegdatabase/experiment/_mapping
       "groupId": {
         "type": "integer"
       },
+      "userId: {
+        "type": "long"
+      },
       "params": {
         "type": "nested",
         "properties": {
