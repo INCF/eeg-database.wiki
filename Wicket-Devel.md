@@ -23,7 +23,7 @@
 * FB/LI login: testovani po migraci na novy server. POSSIBLE FIX
 * bug: ListPersonDataProvider : getIterator je tam if co dela sublist ale nevrati ho...mozna exc. DONE
 * mount internal error page. DONE
-* account overview markup no group visibilita neni ve wicket enclosure
+* account overview markup no group visibilita neni ve wicket enclosure DONE
 
 
 ##EEG Old Portal - git branch
