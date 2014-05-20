@@ -5,11 +5,6 @@
 * Kamil Rendl, A13N0123P, rendlk@students.zcu.cz
 
 ## Schuzka
-* zabezpeceni urcitych stranek. proc na ne ma pristup jen admin kdyz si tam pak rika uzivatel o odber novinek z ruznych vyzkumnych skupin kde jsem member ???
-* proc muzou pridavat komentare jen group admin a experimenter a ne i member ???
-
-## TO DO
-* odebrat role u history page..zrusit readera.
 
 ## Nasazeni
 * pro nasazeni zmen z branche kivjet2014 je nutne pustit hibernate v modu update.
