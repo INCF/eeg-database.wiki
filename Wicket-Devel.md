@@ -11,7 +11,7 @@
  * SECURITY stranek a pristupy na ne. Dost se zamichavaj ROLE a GROUP ROLE. Az na konci meho projektu jsem si vsiml ze experimenter neni ROLE_EXPERIMENTER ale GROUP_ROLE_ADMIN nebo GROUP_ROLE_EXPERIMENTER. A group role se ziskavaj pres SecurityFacade. Mozny vylepseni pro zabezpeceni stranek je neptat se na strance jestli mam prislusne group role ale mit role a group role uz pripraveny v session a pridat group role do anotaci v hlavickach stranky. Tim se vyresi jejich viditelnost v menu a zaroven se bude lepe resit zabezpeceni stranek.
 
 ## OPSWI
-* TODO create own captcha component with using this captcha service.
+* History page - nema vyplneny data v tabulce. Proc ? Nejsou v databazi ?
 * register page: zlobi calendar. DONE
 * register page: zlobi captcha. DONE
 * obecne: vyjimky atd skryty za internal error page. pri development modu se neskryvaji. DONE
@@ -20,7 +20,7 @@
 * spring: prepracovat contexty tak aby bezel jen 1. {I.}
 * test database : drop datafiles z testovani velkych souboru DONE
 * generic parameter : pripravit panel pro generic parametr {II.}
-* FB/LI login: testovani po migraci na novy server. POSSIBLE FIX
+* FB/LI login: testovani po migraci na novy server. Login OK, Registration TEST
 * bug: ListPersonDataProvider : getIterator je tam if co dela sublist ale nevrati ho...mozna exc. DONE
 * mount internal error page. DONE
 * account overview markup no group visibilita neni ve wicket enclosure DONE
