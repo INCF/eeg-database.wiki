@@ -43,8 +43,9 @@ The URL is following:
 It supports only the XML format again. Unlike with templates, only two operations are supported for this URL:
 *	GET downloads an odML document with all records of the given entity, or with just one record specified by the optional id parameter.
 *	POST uploads an odML document with a new record to the server.
+
 In addition the service provides two more URLs so as a client can query for existing data records similarly to querying for available templates. They support both the XML and JSON responses.
-*	/rest/form-layouts/data/count?entity=<entityName>
+*	'/rest/form-layouts/data/count?entity=<entityName>'
 This URL returns the number of records for the given entity.
-*	/rest/form-layouts/data/ids?entity=<entityName>
+*	'/rest/form-layouts/data/ids?entity=<entityName>'
 Returns a list of all records' IDs (for the given entity). 
