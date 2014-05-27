@@ -1,13 +1,13 @@
 **Provided RESTful API**
 
-A RESTful web-service endpoint is available for both testing and production servers. Web-services are secured using basic authentication. When a user wants to access them he/she has to create an account first:
+A RESTful web-service endpoint is available for testing and production servers. Web-services are secured using basic authentication. When a user wants to access them he/she has to create an account first:
 
 * Testing server: http://uu404p22-kiv.fav.zcu.cz:8080
 * Production server: https://eegdatabase.kiv.zcu.cz
 
 **Querying Available Templates:**
 
-A framework for generation graphical templates from a database structure is implemented. 
+A framework to generate graphical templates from a database structure is implemented. 
 
 Following URLs access templates available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
