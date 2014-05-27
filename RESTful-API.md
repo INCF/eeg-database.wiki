@@ -4,7 +4,7 @@
 
 Following URLs provide means to discover which templates are available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
-	Accept: 'application/json'
+	Accept: application/json
 
 Description of individual supported URLs follows.
 •	/rest/form-layouts/count[?form=<formName>]
