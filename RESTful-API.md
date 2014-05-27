@@ -10,11 +10,11 @@ Following URLs are provided:
 
 	/rest/form-layouts/count[?form=<formName>]
 
-This URL returns number of available templates. There are two values – number of templates owned by the current user and number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form):
+Returns number of available templates. There are two values – number of templates owned by the current user and number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form).
 
 	/rest/form-layouts/available[?form=<formName>&mineOnly=true]
 
-This URL returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If set to true, only templates owned by the current user are returned:
+Returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If set to true, only templates owned by the current user are returned:
 
 	/rest/form-layouts/form/count
 
