@@ -1,12 +1,12 @@
 **Provided RESTful API**
 
-*Querying Available Templates:*
+**Querying Available Templates:**
 
 Following URLs provide means to discover which templates are available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
 	Accept: application/json
 
-Description of individual supported URLs follows:
+Following URLs are provided:
 
 	/rest/form-layouts/count[?form=<formName>]
 
@@ -24,7 +24,8 @@ Functionality of this URL is similar to the first one, but this one returns numb
 
 This URL is similar to the second one, except this one returns list of names of distinct forms for which at least one template is available. The mineOnly parameter can be used again.
 
-*Transferring Templates*
+**Transferring Templates**
+
 Only the XML format is supported. The URL is following:
 
 	/rest/form-layouts?form=<formName>&layout=<layoutName>
@@ -36,7 +37,7 @@ A client can use all CRUD operations:
 *	DELETE deletes a template owned by the current user.
 For POST and PUT requests the content-type must be application/xml.
 
-*Transferring Data*
+**Transferring Data**
 
 The URL is following:
 `/rest/form-layouts/data?entity=<entityName>[&id=<recordId>]`
