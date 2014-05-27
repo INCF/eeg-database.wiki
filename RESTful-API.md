@@ -7,7 +7,7 @@ A RESTful web-service endpoint is available for testing and production servers. 
 
 **Querying Available Templates:**
 
-A framework to generate graphical templates from a database structure is implemented. 
+A framework to generate graphical templates from a database structure is implemented. The idea of implemented framework is described here: http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6645264
 
 Following URLs access templates available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
@@ -17,11 +17,11 @@ Provided URLs:
 
 	/rest/form-layouts/count[?form=<formName>]
 
-It returns number of available templates. There are two values – number of templates owned by the current user and number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form).
+It returns two values (1) number of templates owned by the current user and (2) number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form).
 
 	/rest/form-layouts/available[?form=<formName>&mineOnly=true]
 
-It returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If set to true, only templates owned by the current user are returned.
+It returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If is set to true, only templates owned by the current user are returned.
 
 	/rest/form-layouts/form/count
 
