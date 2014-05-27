@@ -23,9 +23,12 @@ Functionality of this URL is similar to the first one, but this one returns numb
 	/rest/form-layouts/form/available[?mineOnly=true]
 
 This URL is similar to the second one, except this one returns list of names of distinct forms for which at least one template is available. The mineOnly parameter can be used again.
-5.5.2	Transferring Templates
+
+**Transferring Templates**
 Only the XML format is supported. The URL is following:
+
 	/rest/form-layouts?form=<formName>&layout=<layoutName>
+
 A client can use all CRUD operations:
 •	GET downloads a template from the server.
 •	POST uploads a new template to the server.
