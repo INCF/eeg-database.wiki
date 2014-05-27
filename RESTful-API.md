@@ -18,8 +18,10 @@ This URL returns a list of available templates. Every entry of the list contains
 
 	/rest/form-layouts/form/count
 
-Functionality of this URL is similar to the first one, but this one returns number of distinct forms for which at least one template is available.
-•	/rest/form-layouts/form/available[?mineOnly=true]
+Functionality of this URL is similar to the first one, but this one returns number of distinct forms for which at least one template is available:
+
+	/rest/form-layouts/form/available[?mineOnly=true]
+
 This URL is similar to the second one, except this one returns list of names of distinct forms for which at least one template is available. The mineOnly parameter can be used again.
 5.5.2	Transferring Templates
 Only the XML format is supported. The URL is following:
