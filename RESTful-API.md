@@ -1,17 +1,23 @@
 **Provided RESTful API**
 
-*Querying Available Templates*
+*Querying Available Templates:*
 
 Following URLs provide means to discover which templates are available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
 	Accept: application/json
 
-Description of individual supported URLs follows.
-•	/rest/form-layouts/count[?form=<formName>]
-This URL returns number of available templates. There are two values – number of templates owned by the current user and number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form).
-•	/rest/form-layouts/available[?form=<formName>&mineOnly=true]
-This URL returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If set to true, only templates owned by the current user are returned.
-•	/rest/form-layouts/form/count
+Description of individual supported URLs follows:
+
+	/rest/form-layouts/count[?form=<formName>]
+
+This URL returns number of available templates. There are two values – number of templates owned by the current user and number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form):
+
+	/rest/form-layouts/available[?form=<formName>&mineOnly=true]
+
+This URL returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If set to true, only templates owned by the current user are returned:
+
+	/rest/form-layouts/form/count
+
 Functionality of this URL is similar to the first one, but this one returns number of distinct forms for which at least one template is available.
 •	/rest/form-layouts/form/available[?mineOnly=true]
 This URL is similar to the second one, except this one returns list of names of distinct forms for which at least one template is available. The mineOnly parameter can be used again.
