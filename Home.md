@@ -19,6 +19,7 @@ If you are at first time here, please click on "Watch" button above. This projec
 * Metadata model: [[(Meta)Data model]]
 * KIV / JET 2014 workspace ( CZECH ONLY ): [[KIV-JET-2014]]
 * How to work with home made libaries: [[nexus]]
+* RESTful API (not only) for mobile devices
 
 
 
