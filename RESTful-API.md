@@ -1,5 +1,6 @@
 **Provided RESTful API**
-Querying Available Templates
+*Querying Available Templates*
+
 Following URLs provide means to discover which templates are available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 	Accept: application/json
 Description of individual supported URLs follows.
