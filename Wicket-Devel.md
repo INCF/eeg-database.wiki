@@ -107,3 +107,10 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
  * Prepis probiha takto. Z jsp sablony ziskam structuru a vzhled stranky. Vycistim z ni specificke veci pro JSP a zbyde mi opravdu cisty HTML text. Upravim tridy. Vymazu veci ktere dogeneruje wicket. Jako <option> pro html componenty <select>. Tu nam tam doda wicket componenta az ji dame polozky co v seznamu pak chceme videt. 
  * Z html potom je videt jak mam poskladat structuru component. Jestli potrebuju formular atd. V javove tride pro stranku pak pripravim jednotlive componenty s jejich specifickymy ID. Pokud je to formular dodam validace. Ruzne tlacitka a odkazy jsou take componenty a jejich akce se zpracovavaji v metodach onClick, onSubmit. staci pridat componentu a ona si sama vynuti dopsani teto metody. Z controleru vezmu logiku chovani stranek pri submitu nebo pri ruznych akcich a prepisu ji do stranky. IDcka ktera jsme priradili componentam dodam do html souboru. Stranku pridam do menu nebo do odkazu ktere na ni maji vest. V zakladni aplikaci wicketu ji priradim jeji url pod kterym bude v prohlizeci videt. Pridam anotaci pro autorizaci a zabezpeceni. Je dobre si stranku parkrat zkusit otestovat zda jeji chovani opravdu sedi.
 * Tento postup fungovat muze ale i nemusi. Nektere stranky muzou mit structuru ktera se primo pro wicket nehodi. Neni dobre se tohodle primo drzet. Staci se zamyslet jak to pro wicket upravit aby to bylo pro nej jednodussi. Drzet za kazdou cenu stejnej vzhled webu neni dobry pro pripady kdy JSP sablona to zvlada jednodusse ale pro wicket je tento layout velmi pracny. Rozvrzeni component do mensich panelu a fragmentu muze ale nemusi byt prinosem.
+
+### Prototype3:
+![](https://www.dropbox.com/s/lbtdkwtjkdrlmyu/Screenshot%202014-06-15%2022.10.27.png)
+![](https://www.dropbox.com/s/isif57456m4ofge/Screenshot%202014-06-15%2022.05.50.png)
+![](https://www.dropbox.com/s/ztuw492119eoo1h/Screenshot%202014-06-15%2022.22.28.png)
+![](https://www.dropbox.com/s/2vwuh9xnjy5f9g5/Screenshot%202014-06-15%2022.22.30.png)
+![](https://www.dropbox.com/s/e6wxlhya595yjna/Screenshot%202014-06-15%2022.22.34.png)
