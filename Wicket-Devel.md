@@ -109,8 +109,8 @@ _* postrehy z prace s wicketem. Mam jich hafec ze to snad nejde ani sepsat._
 * Tento postup fungovat muze ale i nemusi. Nektere stranky muzou mit structuru ktera se primo pro wicket nehodi. Neni dobre se tohodle primo drzet. Staci se zamyslet jak to pro wicket upravit aby to bylo pro nej jednodussi. Drzet za kazdou cenu stejnej vzhled webu neni dobry pro pripady kdy JSP sablona to zvlada jednodusse ale pro wicket je tento layout velmi pracny. Rozvrzeni component do mensich panelu a fragmentu muze ale nemusi byt prinosem.
 
 ### Prototype3:
-![](https://www.dropbox.com/s/lbtdkwtjkdrlmyu/Screenshot%202014-06-15%2022.10.27.png)
-![](https://www.dropbox.com/s/isif57456m4ofge/Screenshot%202014-06-15%2022.05.50.png)
-![](https://www.dropbox.com/s/ztuw492119eoo1h/Screenshot%202014-06-15%2022.22.28.png)
-![](https://www.dropbox.com/s/2vwuh9xnjy5f9g5/Screenshot%202014-06-15%2022.22.30.png)
-![](https://www.dropbox.com/s/e6wxlhya595yjna/Screenshot%202014-06-15%2022.22.34.png)
+[Old](https://www.dropbox.com/s/lbtdkwtjkdrlmyu/Screenshot%202014-06-15%2022.10.27.png)
+[New](https://www.dropbox.com/s/isif57456m4ofge/Screenshot%202014-06-15%2022.05.50.png)
+[Mob1](https://www.dropbox.com/s/ztuw492119eoo1h/Screenshot%202014-06-15%2022.22.28.png)
+[Mob2](https://www.dropbox.com/s/2vwuh9xnjy5f9g5/Screenshot%202014-06-15%2022.22.30.png)
+[Mob3](https://www.dropbox.com/s/e6wxlhya595yjna/Screenshot%202014-06-15%2022.22.34.png)
