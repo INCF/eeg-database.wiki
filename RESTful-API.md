@@ -2,7 +2,7 @@
 
 A RESTful web-service endpoint is available for testing and production servers. Web-services are secured using basic authentication. When a user wants to access them he/she has to create an account first:
 
-* Testing server: http://uu404p22-kiv.fav.zcu.cz:8080
+* Testing server: http://eeg2.kiv.zcu.cz:8080
 * Production server: https://eegdatabase.kiv.zcu.cz 
 
 **Querying Available Templates:**
