@@ -22,7 +22,7 @@ Now, Installation of ellasticsearch is as usuall with Linux packages
 Necessary configuration is in  /etc/elasticsearch/elasticsearch.yml and /etc/default/elasticsearch.
 
 There is need to change:
-`cluster.name: eeg-dev`
+`cluster.name: eeg-dev
 
 `node.name: es-eeg-dev`
 
