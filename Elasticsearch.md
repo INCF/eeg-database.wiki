@@ -4,7 +4,7 @@
 
 Because of elasticsearch is not in an oficial (Debian) repository, there is necessary to add the one. 
 
-In the sudo user, necessary steps follows:
+In the sudo user, necessary steps follow:
 
 Adding a new repository signature:
 
