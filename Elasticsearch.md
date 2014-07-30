@@ -7,8 +7,10 @@ Because of elastic search is not in an oficial (Debian) repository, there is nec
 In sudo user, necessary steps follows:
 
 Adding a new repository signature:
+
 `wget -O - http://packages.elasticsearch.org/GPG-KEY-elasticsearch | apt-key add -`
 Adding repository:
+
 echo ` "deb http://packages.elasticsearch.org/elasticsearch/1.0/debian stable main" >> 
 /etc/apt/sources.list `
 
