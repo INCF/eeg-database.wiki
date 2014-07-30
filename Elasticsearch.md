@@ -27,7 +27,8 @@ There is need to change:
 
 `node.name: es-eeg-dev` - The name of node in the cluster (in case of more nodes, different names must be used).
 
-Config paths. 
+Config paths (here the home directory is used for data and logs):
+
 `path.conf: /etc/elasticsearch`
 
 `path.data: /home/elasticsearch/data`
