@@ -2,20 +2,21 @@
 
 #Installation
 
-Because of elastic search is not in an oficial (Debian) repository, there is necessary to add a one. 
+Because of elasticsearch is not in an oficial (Debian) repository, there is necessary to add the one. 
 
-In sudo user, necessary steps follows:
+In the sudo user, necessary steps follows:
 
 Adding a new repository signature:
 
 `wget -O - http://packages.elasticsearch.org/GPG-KEY-elasticsearch | apt-key add -`
 
-Adding repository:
+Adding a repository:
 
 `echo  "deb http://packages.elasticsearch.org/elasticsearch/1.0/debian stable main" >> 
 /etc/apt/sources.list `
 
-Now, Installation of ellasticsearch is as usuall with Linux packages
+Now, installation of ellasticsearch is as usuall with Linux packages:
+
 `apt-get update && apt-get install elasticsearch`
 
 
@@ -23,9 +24,9 @@ Necessary configuration is in  /etc/elasticsearch/elasticsearch.yml and /etc/def
 
 There is need to change:
 
-`cluster.name: eeg-dev` - The name of cluster instance
+`cluster.name: eeg-dev` - The name of a cluster instance
 
-`node.name: es-eeg-dev` - The name of node in the cluster (in case of more nodes, different names must be used).
+`node.name: es-eeg-dev` - The name of a node in the cluster (in case of more nodes, different names must be used).
 
 Config paths (here the home directory is used for data and logs):
 
@@ -37,9 +38,9 @@ Config paths (here the home directory is used for data and logs):
 
 path.plugins: /home/elasticsearch/plugins`
 
-`discovery.zen.ping.multicast.enabled: false` - Disable scanning of node with different cluster names
+`discovery.zen.ping.multicast.enabled: false` - Disable scanning of nodes with different cluster names
 
-Now, the elastic search should be able to run by init.d script
+Now, elasticsearch can be run by an init.d script:
 
 `/etc/init.d/elasticsearch start`
 
