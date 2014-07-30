@@ -22,10 +22,12 @@ Now, Installation of ellasticsearch is as usuall with Linux packages
 Necessary configuration is in  /etc/elasticsearch/elasticsearch.yml and /etc/default/elasticsearch.
 
 There is need to change:
-`cluster.name: eeg-dev`
 
-`node.name: es-eeg-dev`
+`cluster.name: eeg-dev` - The name of cluster instance
 
+`node.name: es-eeg-dev` - The name of node in the cluster (in case of more nodes, different names must be used).
+
+Config paths. 
 `path.conf: /etc/elasticsearch`
 
 `path.data: /home/elasticsearch/data`
@@ -34,10 +36,11 @@ There is need to change:
 
 path.plugins: /home/elasticsearch/plugins`
 
+`discovery.zen.ping.multicast.enabled: false` - Disable scanning of node with different cluster names
 
-`discovery.zen.ping.multicast.enabled: false`
+Now, the elastic search should be able to run by init.d script
 
-
+`/etc/init.d/elasticsearch start`
 
 
 ## Integration with spring
