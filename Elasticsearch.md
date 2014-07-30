@@ -26,13 +26,14 @@ There is need to change:
 
 `node.name: es-eeg-dev`
 
-`path.conf: /etc/elasticsearch
+`path.conf: /etc/elasticsearch`
 
-path.data: /home/elasticsearch/data
+`path.data: /home/elasticsearch/data`
 
-path.logs: /home/elasticsearch/logs
+`path.logs: /home/elasticsearch/logs`
 
 path.plugins: /home/elasticsearch/plugins`
+
 
 `discovery.zen.ping.multicast.enabled: false`
 
