@@ -36,7 +36,7 @@ Config paths (here the home directory is used for data and logs):
 
 `path.logs: /home/elasticsearch/logs`
 
-path.plugins: /home/elasticsearch/plugins`
+`path.plugins: /usr/share/elasticsearch/plugins`
 
 `discovery.zen.ping.multicast.enabled: false` - Disable scanning of nodes with different cluster names
 
