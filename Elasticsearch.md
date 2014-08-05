@@ -12,7 +12,7 @@ Adding a new repository signature:
 
 Adding a repository:
 
-`echo  "deb http://packages.elasticsearch.org/elasticsearch/1.0/debian stable main" >> 
+`echo  "deb http://packages.elasticsearch.org/elasticsearch/1.3/debian stable main" >> 
 /etc/apt/sources.list `
 
 Now, installation of ellasticsearch is as usuall with Linux packages:
