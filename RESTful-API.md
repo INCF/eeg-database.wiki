@@ -5,11 +5,12 @@ A RESTful web-service endpoint is available for testing and production servers. 
 * Testing server: http://eeg2.kiv.zcu.cz:8080
 * Production server: https://eegdatabase.kiv.zcu.cz 
 
-**Querying Available Templates:**
 
 A framework to generate graphical templates from a database structure is implemented. The idea of implemented framework is described here: http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6645264
 
-Following URLs access templates available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
+**Querying Available Templates**
+
+Several URLs access templates available on the server. They support only the GET method. Both XML and JSON responses are supported, XML being the default one. JSON can be requested using the Accept header in the HTTP request:
 
 	Accept: application/json
 
