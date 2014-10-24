@@ -22,7 +22,7 @@ It returns two values (1) number of templates owned by the current user and (2) 
 * **type** - Restricts results to a given template type. Currently supported values are ODML-GUI and ODML-EEGBASE.
 * **form** - Restricts results to a given form (there can be more templates for one form).
 
-If none of them is provided all currently available templates are considered.
+If none of them is provided all currently available templates are used.
 
 	/rest/form-layouts/available[?type=<type>&form=<name>&mineOnly=true]
 
@@ -31,6 +31,7 @@ It returns a list of available templates. Every entry of the list contains the n
 * **form** - Restricts results to a given form (there can be more templates for one form).
 * **mineOnly** - If set to true, only templates owned by the current user are returned.
 
+If none of them is provided all currently available templates are listed.
 
 	/rest/form-layouts/form/count
 
