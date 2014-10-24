@@ -16,13 +16,16 @@ Several URLs access templates available on the server. They support only the GET
 
 Provided URLs:
 
-	/rest/form-layouts/count[?form=<formName>]
+	/rest/form-layouts/count[?type=<templateType>&form=<formName>]
 
 It returns two values (1) number of templates owned by the current user and (2) number of all templates. The optional form parameter restricts result to a given form (there can be more templates for one form).
 
-	/rest/form-layouts/available[?form=<formName>&mineOnly=true]
+	/rest/form-layouts/available[?type=<templateType>&form=<formName>&mineOnly=true]
 
-It returns a list of available templates. Every entry of the list contains the name of the form and name of the layout. The optional form parameter restricts results to a given form. Another optional parameter is mineOnly. If is set to true, only templates owned by the current user are returned.
+It returns a list of available templates. Every entry of the list contains the name of the form, the name of the layout and the type of the template. There are three optional parameters:
+* type - Restricts results to a given template type. Currently supported are ODML-GUI and ODML-EEGBASE.
+* form - Restricts results to a given form if used (there can be more templates for one form)
+* mineOnly - If set to true, only templates owned by the current user are returned.
 
 	/rest/form-layouts/form/count
 
