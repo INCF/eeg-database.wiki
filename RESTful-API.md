@@ -19,8 +19,8 @@ Provided URLs:
 	/rest/form-layouts/count[?type=<templateType>&form=<formName>]
 
 It returns two values (1) number of templates owned by the current user and (2) number of all templates. There are two optional parameters:
-* _type_ - Restricts results to a given template type. Currently supported values are ODML-GUI and ODML-EEGBASE.
-* _form_ - Restricts results to a given form (there can be more templates for one form).
+* **type** - Restricts results to a given template type. Currently supported values are ODML-GUI and ODML-EEGBASE.
+* **form** - Restricts results to a given form (there can be more templates for one form).
 
 If none of them is provided all currently available templates are used.
 
