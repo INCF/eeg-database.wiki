@@ -58,7 +58,7 @@ For POST and PUT requests the content-type must be application/xml.
 
 The URL is following:
 
-	`/rest/form-layouts/data?entity=<entityName>&type=<type>[&id=<recordId>]`
+	/rest/form-layouts/data?entity=<entityName>&type=<type>[&id=<recordId>]
 
 It supports only the XML format again. The `entity` parameter denotes the required data entity. The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
 *	GET downloads an odML document with all records of the given entity, or with just one record specified by the optional id parameter.
