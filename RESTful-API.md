@@ -57,11 +57,11 @@ For POST and PUT requests the content-type must be application/xml.
 **Transferring Data**
 
 The URL is following:
-`/rest/form-layouts/data?entity=<entityName>[&id=<recordId>]`
+`/rest/form-layouts/data?entity=<entityName>&type=<type>[&id=<recordId>]`
 
-It supports only the XML format again. Unlike with templates, only two operations are supported for this URL:
+It supports only the XML format again. The `entity` parameter denotes the required data entity. The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
 *	GET downloads an odML document with all records of the given entity, or with just one record specified by the optional id parameter.
-*	POST uploads an odML document with a new record to the server.
+*	POST uploads an odML document with a new record to the server. It returns ID if the new record.
 
 In addition the service provides two more URLs so as a client can query for existing data records similarly to querying for available templates. They support both the XML and JSON responses.
 *	`/rest/form-layouts/data/count?entity=<entityName>`
