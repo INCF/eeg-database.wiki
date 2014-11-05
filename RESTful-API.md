@@ -71,4 +71,5 @@ This URL returns the number of records for the given entity.
 Returns a list of all records' IDs (for the given entity). 
 
 **Data References**
+
 A data object can reference other data objects stored in EEGBase's database. In order to achieve this in odML documents we have introduced a special property named "id". The odML document can either specify all required properties of a given data entity, or use just the id property which means the object is already stored in database. Then the data object can be obtained using the URL for data transfer (see above) with the `id` attribute set. If a client application wants to reference existing records in uploaded data it MUST use this approach, i.e. reference existing data records with the property named "id". Otherwise the data record is considered new and will be created in the database.
