@@ -60,7 +60,8 @@ The URL is following:
 
 	/rest/form-layouts/data?entity=<entityName>&type=<type>[&id=<recordId>]
 
-It supports only the XML format again. The `entity` parameter denotes the required data entity. Its name can be found in a template as the `type` attribute of a section. The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
+It supports only the XML format again. The `entity` parameter denotes the required data entity. Its name can be found in an odML template as the `type` attribute of a section. For example, if the odML template contains section of type "Person" then the entity name is "Person". 
+The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
 *	GET downloads an odML document with all records of the given entity, or with just one record specified by the optional id parameter.
 *	POST uploads an odML document with a new record to the server. It returns ID of the created record.
 
