@@ -60,7 +60,7 @@ The URL is following:
 
 	/rest/form-layouts/data?entity=<entityName>&type=<type>[&id=<recordId>]
 
-It supports only the XML format again. The `entity` parameter denotes the required data entity. The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
+It supports only the XML format again. The `entity` parameter denotes the required data entity. Its name can be found in a template as the `type` attribute of a section. The `type` parameter determines the type of odML document, supported values are ODML-GUI and ODML-EEGBASE. Unlike with templates, only two operations are supported for this URL:
 *	GET downloads an odML document with all records of the given entity, or with just one record specified by the optional id parameter.
 *	POST uploads an odML document with a new record to the server. It returns ID of the created record.
 
@@ -72,4 +72,4 @@ Returns a list of all records' IDs (for the given entity).
 
 **Data References**
 
-A data object can reference other data objects stored in EEGBase's database. In order to achieve this in odML documents we have introduced a special property named "id". The odML document can either specify all required properties of a given data entity, or use just the id property which means the object is already stored in database. Then the data object can be obtained using the URL for data transfer (see above) with the `id` attribute set. If a client application wants to reference existing records in uploaded data it MUST use this approach, i.e. reference existing data records with the property named "id". Otherwise the data record is considered new and will be created in the database.
+A data object can reference other data objects stored in EEGBase's database. In order to achieve this in odML documents we have introduced a special property named "id". The odML document can either specify all required properties of a given data entity, or use just the id property which means the object is already stored in database. In the latter case the referenced data can be obtained using the URL for data transfer (see above) with the `id` attribute set. If a client application wants to reference existing records in uploaded data it MUST use this approach, i.e. reference existing data records with the property named "id". Otherwise the data record is considered new and will be created in the database.
