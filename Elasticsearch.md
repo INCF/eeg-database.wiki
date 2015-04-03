@@ -73,7 +73,7 @@ todo (interceptor, Experiment+ExperimentElastic classes...)
 * We use elasticsearch version 1.0.1 (http://www.elasticsearch.org/downloads/1-0-1/) - this is essential - the driver included in nexus repository is made for this exact version and usage of any other can lead to unpredicted results. 
 * One non-replicated node runs on this server with standard five shards. There is (obviously) custom mapping defined like:
 ```
-POST http://eeg2.kiv.zcu.cz:9200/eegdatabase
+curl -XPUT 'http://eeg2.kiv.zcu.cz:9200/eegdatabase' -d
 ```
 ```json
 {
@@ -112,7 +112,7 @@ POST http://eeg2.kiv.zcu.cz:9200/eegdatabase
 ```
 and then mapping for experiment type
 ```
-PUT http://eeg2.kiv.zcu.cz:9200/eegdatabase/experiment/_mapping
+curl -XPUT 'http://eeg2.kiv.zcu.cz:9200/eegdatabase/experiment/_mapping' -d
 ```
 ```json
 {
